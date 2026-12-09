@@ -1,12 +1,18 @@
-import React, { Component } from 'react'
+import React from 'react'
 import Link from 'next/link'
+
+const titleStyle = {
+  fontFamily: "'La Belle Aurore', sans-serif",
+  color: 'black',
+  fontSize: 26,
+}
 
 export default class Header extends React.Component {
 
   render() {
     return (
       <div>
-        <Link href={this.props.locale ? `/${this.props.locale}` : '/'}>
+        <Link href={this.props.locale ? `/${this.props.locale}` : '/'} style={titleStyle}>
           Maria Martucci
         </Link>
         <style jsx>{`
@@ -15,16 +21,6 @@ export default class Header extends React.Component {
             padding-top: 10px;
             padding-bottom: 10px;
             background-color: #feb236;
-          }
-          span {
-            font-family: 'La Belle Aurore', sans-serif;
-            color: black;
-            font-size: 26px;
-          }
-          a {
-            font-family: 'La Belle Aurore', sans-serif;
-            color: black;
-            font-size: 26px;
           }
           @media (min-width: 768px) {
             div {
@@ -36,5 +32,3 @@ export default class Header extends React.Component {
     )
   }
 }
-
-// export default Header
