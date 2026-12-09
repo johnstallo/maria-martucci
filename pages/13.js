@@ -22,7 +22,7 @@ export default () => (
 
     <p>One word led to another, and soon Mum was speaking about the gospel. The woman listened. “What you say is lovely to hear. But people say evangelicals are bad people, and that in church they speak ill of all the saints. They say you’ve been excommunicated too.”</p>
 
-    <p>“Why don’t you come to church with us one evening and hear for yourself?” Mum asked. “I can’t. I can hardly walk.” “Don’t worry. We’ll take you in the car.” The woman agreed to go, just out of curiosity.</p>
+    <p>“Why don’t you come to church with us one evening and hear for yourself?” Mum asked. “I can’t. I can’t even walk.” “Don’t worry. We’ll take you in the car.” The woman agreed to go, just out of curiosity.</p>
 
     <p>At the first opportunity, Titina and her mother got into the car with Mum and my brother Donato, and they all went to worship together. Afterwards the two women said, “People say such terrible things about evangelicals, but we saw nothing wrong in anything you did. We liked it so much we want to come with you every time.”</p>
 

@@ -7,7 +7,7 @@ export default () => (
     next="/5"
     nextTitle="Gino’s Healing">
 
-    <p>Our house had a courtyard with a little henhouse. One day Dad saw one of the hens die. “Cook that hen in tomato sauce tomorrow,” he said. “And make orecchiette to go with it.” We were desperately poor, and his mouth was already watering at the thought of meat cooked in sauce. Mum said, “I’d like my orecchiette with ricotta.”</p>
+    <p>Our house had a courtyard with a little henhouse. One day Dad saw one of the hens die. “Cook that hen in tomato sauce tomorrow,” he said. “And make orecchiette to go with it.” We were desperately poor, and his mouth was already watering at the thought of meat cooked in sauce. Mum said, “I don’t want the ragù. I want orecchiette with ricotta.”</p>
 
     <p>The next day she cooked the hen in sauce and set aside some pasta with ricotta for herself.</p>
 

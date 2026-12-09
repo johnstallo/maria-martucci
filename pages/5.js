@@ -23,6 +23,6 @@ export default () => (
 
     <p>That night Mum made a vow. “Lord, whatever illness comes upon me from now on, you will be my doctor and my medicine.”</p>
 
-    <p>That day God healed Gino and saved my father and nearly all the relatives on both sides of our family from the sickness of sin. Many of our neighbours came to faith too, and by God’s grace people continued turning to him for a long time afterwards. The more the apostles were persecuted, the more the Lord worked through them (Acts 19:20). In the same way, the more my mother was insulted and reviled, the stronger her faith grew. All the glory belongs to God. Even in those hard days he was saving people and baptising them in the Holy Spirit.</p>
+    <p>That day God healed Gino and saved my father and nearly all the relatives on both sides of our family from the sickness of sin. The Lord saved many of our neighbours too, and by God’s grace people continued turning to him for a long time afterwards. The more the apostles were persecuted, the more the Lord worked through them (Acts 19:20). In the same way, the more my mother was insulted and reviled, the stronger her faith grew. All the glory belongs to God. Even in those hard days he was saving people and baptising them in the Holy Spirit.</p>
   </ChapterLayout>
 )

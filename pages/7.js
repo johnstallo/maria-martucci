@@ -28,7 +28,7 @@ export default () => (
 
     <p><i>The verses Maria had in mind refer specifically to placing one’s trust in other people instead of in God. Other passages speak more directly about confession and trusting in Christ alone for forgiveness. Hebrews 4:16 tells us that through Christ’s sacrifice we can approach God himself with confidence. Hebrews 4:14–15 and 10:21 speak of Jesus as our one great High Priest. First John 1:9 tells us that when we confess our sins, he alone is faithful and just to forgive us and cleanse us from all unrighteousness.</i></p>
 
-    <p><i>James 5:16 tells us to confess our sins to one another. The point is that when we hurt or wrong someone, we ought to ask that person’s forgiveness. The verse goes on to encourage believers to pray for one another. It says nothing about a human priest granting forgiveness of sins.</i></p>
+    <p><i>When James 5:16 tells us to confess our sins to one another, it does not refer to human priests but simply means that if we have offended or harmed our neighbour, it is right and necessary to ask that person’s forgiveness. The verse goes on to encourage believers to pray for one another. It says nothing about the remission of sins.</i></p>
 
     <p>The women cited several more passages. “You’re lying!” the priest said. “You say neither of you can read. How do you know so many verses?” Mum answered, “Don Antonio, you’re a priest. Don’t you know the Bible says, <BibleQuote>‘And when they bring you to trial and deliver you over, do not be anxious beforehand what you are to say, but say whatever is given you in that hour, for it is not you who speak, but the Holy Spirit.’</BibleQuote>?” (Mark 13:11, see also Matthew 10:19.) Feeling he had lost the argument, the priest angrily sent them away.</p>
 

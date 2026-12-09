@@ -11,7 +11,7 @@ export default () => (
 
     <p>In 1947, after Gino was healed, my father came to faith in the gospel.</p>
 
-    <p>As I’ve said, whenever Mum visited her family in Mottola, she went to the Baptist church to hear the Word of God preached. Massafra still had no established evangelical congregation, so she asked the Baptist pastor to come and preach to the believers there. Since his conversion, Dad no longer forbade Mum to go. In fact, he could hardly wait to go to worship in Mottola himself, to pray and hear the gospel alongside his wife. The pastor began coming to our house from time to time. Brother Michele Andrisani from Matera and Brother Raffaele Pignone from Bari also offered to come and lead services.</p>
+    <p>As I’ve said, whenever Mum visited her family in Mottola, she went to the Baptist church to hear the Word of God preached. Massafra still had no established evangelical congregation, so she asked the Baptist pastor to come and preach to the believers there. Since his conversion, Dad no longer forbade Mum to go. In fact, he could hardly wait to go to worship in Mottola himself, to pray and hear the gospel alongside his wife. The pastor began coming to our house from time to time. Around the same time, Brother Michele Andrisani from Matera and Brother Raffaele Pignone from Bari began visiting us from time to time. They offered to lead services in our home.</p>
 
     <p>In 1947 my parents had another daughter, the little sister I’d waited so long for. They called her Antonia Rosa. She was the first of us children who wasn’t baptised as a baby in the Catholic tradition.</p>
 
@@ -25,7 +25,7 @@ export default () => (
 
     <p>One visit in particular stays with me. A group of young Catholics had heard about our meetings. They pretended they had come to listen. They had come to make fun of us, and already had pebbles in their hands, ready to throw. The pastor began reading Isaiah 40:3: <BibleQuote>“A voice cries: ‘In the wilderness prepare the way of the Lord; make straight in the desert a highway for our God.’”</BibleQuote> One of the young men, Salvatore Convertino, taught the Catholic catechism. He recognised the passage as Scripture and stopped the others from throwing their stones.</p>
 
-    <p>Afterwards the young men stayed to argue. Salvatore challenged Mum about idols and statues. On the chest of drawers behind our pulpit, which was really just a table, sat a rag doll. It was mine. I was about nine.</p>
+    <p>Afterwards the young men stayed to argue. Salvatore accused Mum of being inconsistent about idols and statues. He pointed out that there was a rag doll on the chest of drawers behind our pulpit, which was really just a table. It was the doll I played with. I was about nine.</p>
 
     <p>When the young men ran out of answers, they decided to bring the priests they trusted to settle religious questions. Once everyone had gone, Mum threw my doll away to avoid any further misunderstanding. I promised myself that if I ever got the chance, I’d throw a stone at that young man’s head.</p>
 
@@ -37,7 +37,7 @@ export default () => (
 
     <p>In 1951 my parents were able to buy a plot of 150 square metres and build a bigger home. Dad set aside the largest room for the Lord’s work. With the Lord’s help the house was ready in 1953, and we held services there until 1957. After that, the Lord provided the church in Massafra with its first dedicated place of worship, on Via Paisiello.</p>
 
-    <p>So many more people had come to faith that our room could no longer hold them. Brother Santoro spoke to the church council about buying land. Pierino, Ettore and Antonio Ramunno offered to put up the walls, and they kept their word. But once the walls were up, there was no money left for the roof.</p>
+    <p>The Lord had saved so many more people that the room in our house could no longer hold everyone. Brother Santoro spoke to the church council about buying land. Pierino, Ettore and Antonio Ramunno offered to put up the walls, and they kept their word. But once the walls were up, there was no money left for the roof.</p>
 
     <p>My parents had kept in touch with believers from America who had stayed with us. With my parents’ permission, Salvatore, then my fiancé, wrote to tell them what we needed. Gifts came from America to finish the work. At last the doors opened, and anyone who wished could come in and hear the Word of the Lord.</p>
 
