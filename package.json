@@ -11,7 +11,7 @@
     "export": "next export"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "keywords": [],
   "author": "",
