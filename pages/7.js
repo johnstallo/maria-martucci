@@ -13,7 +13,7 @@ export default () => (
 
     <p>We bought our groceries from a woman called Scalina. One day my mother had to ask her for credit. She explained about my father’s illness and promised to pay as soon as she could. Scalina understood. “Don’t worry, Maria,” she said. “Take whatever your family needs. You can pay me when your husband gets well.”</p>
 
-    <p>One Saturday the head of the nursery sent for Mum. “Maria, you’ve got the job. You start on Monday. Tomorrow is Sunday, and everyone starting work must go to confession.” My mother said, “You know I’m an evangelical Christian. The Word of God teaches me to confess my sins to him alone. I can’t confess them to a priest. He’s a man, and only God can forgive me.” The head said those were Don Antonio’s orders. My mother wasn’t easily put off. “May I speak to him myself?” she asked politely.</p>
+    <p>One Saturday the head of the nursery sent for Mum. “Maria, you’ve got the job. You start on Monday. Tomorrow is Sunday, and everyone starting work must go to confession.” My mother said, “You know I’m an evangelical Christian. The Word of God teaches me to confess my sins to him alone. I can’t confess my sins to a priest, because he’s only a man, and he isn’t God.” The head said those were Don Antonio’s orders. My mother wasn’t easily put off. “May I speak to him myself?” she asked politely.</p>
 
     <p>“Of course. But Maria, I’m sorry your little girl misses nursery whenever the catechism teachers come.” My little sister Rosa Antonia attended her nursery. “She doesn’t know the catechism,” my mother said, “but she’s been taught the Christian faith. Let’s see what my daughter knows. Would you call one of the Catholic girls?”</p>
 
@@ -68,7 +68,7 @@ export default () => (
 
     <p>At the end of the service the congregation collected a generous sum for my mother, and plenty of food besides. She thanked the Lord and everyone there. “Now I’d like you to come back to Massafra with me,” she told Brother Giancaspero, “and come with me to see Scalina, the shopkeeper.”</p>
 
-    <p>They reached Massafra the next day. Together they went to the shop, and Mum asked Scalina to add up the bill. “I’ve already done it,” she answered at once. “Forty thousand lire.” This was 1948 or 1949, and that was a great deal of money! My mother counted it out and handed it over. Scalina looked up. “Maria! You’re paying me the whole lot?”</p>
+    <p>They reached Massafra the next day. Together they went to the shop, and Mum asked Scalina to add up the bill. “I’ve already done it,” she answered at once. “Forty thousand lire.” This was 1948 or 1949, and that was a great deal of money! My mother took the money and handed it to her. Scalina looked up. “Maria! You’re paying me the whole lot?”</p>
 
     <p>“Didn’t I tell you the Lord I serve and trust would give me what I needed, and I’d pay you back to the last centesimo? He’s done it, and I’ve come to settle my debt.” Once again she spoke to her about Jesus and the love he shows those who love him, fear him and confess their sins to him alone.</p>
 

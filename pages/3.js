@@ -9,7 +9,7 @@ export default () => (
 
     <p>In 1945 my mother gave birth to another son, Luigi, whom we called Gino. When he was a few months old, he developed a high fever and fell ill with meningitis.</p>
 
-    <p>His head was drawn so far back that the back of his head touched his back. To feed him, we had to lay him on his stomach.</p>
+    <p>His head was drawn so far back that the back of his head touched his back. He had to be laid on his stomach to be fed.</p>
 
     <p>My father and the relatives on both sides of the family, none of whom shared my mother’s faith, blamed her for what they called a curse. It had happened, they said, because she had accepted the gospel. They insulted and humiliated her. They even told her that Saint Cosimo, the patron saint of Massafra, was punishing the family for her “new religion”.</p>
 

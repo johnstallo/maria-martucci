@@ -23,7 +23,7 @@ export default () => (
 
     <p>Angela Maria, for that was our neighbour’s name, agreed. For a long time they kept up their arrangement. Angela Maria would read the Bible aloud, and afterwards they would pray.</p>
 
-    <p>The young man who had greeted Angela Maria was Paolo Spada. He couldn’t read either, so he joined the women to listen to the Word of God. Then all three would pray together. The Lord began to bless them.</p>
+    <p>The young man who had greeted Angela Maria was Paolo Spada. He couldn’t read either, so he joined the women to listen to the Word of God. Then all three would pray together. And so the Lord began to bless them.</p>
 
     <p>In 1937 my mother had another son, whom she named Donato. In those days the Fascists in Italy persecuted Pentecostal Christians, and believers also faced persecution from the clergy. Massafra had no Pentecostal church. The few evangelical believers in town met at Angela Maria’s house.</p>
 

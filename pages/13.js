@@ -18,7 +18,7 @@ export default () => (
 
     <p>My mother said she’d gladly speak to her mother. The neighbour warned her she might be shown the door. “Don’t worry,” my mother said with her usual gentle persistence. “Just let me know when she comes, and I’ll find an excuse to drop in. We’ll see what happens.”</p>
 
-    <p>So the day came. My mother knocked at her neighbour’s door to ask whether she could spare a little onion. Titina, for that was the young woman’s name, invited her into the kitchen, where her mother was sitting. “And who is this lovely lady?” my mother asked. “This is my mother. Isn’t she beautiful?” “I’m just an old woman, full of aches and pains,” the older woman said. “Well, the Lord is keeping you young!” my mother replied.</p>
+    <p>So the day came. My mother went to her neighbour’s door and asked whether she could spare a little onion. Titina, for that was the young woman’s name, invited her into the kitchen, where her mother was sitting. “And who is this lovely lady?” my mother asked. “This is my mother. Isn’t she beautiful?” “I’m just an old woman, full of aches and pains,” the older woman said. “Well, the Lord is keeping you young!” my mother replied.</p>
 
     <p>One word led to another, and soon my mother was speaking about the gospel. The woman listened. “What you say is lovely to hear. But people say evangelicals are bad people, and that in church they speak ill of all the saints. They say you’ve been excommunicated too.”</p>
 

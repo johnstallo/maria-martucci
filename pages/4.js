@@ -10,7 +10,7 @@ export default () => (
 
     <p>Our house had a courtyard with a little henhouse. One day Dad saw one of the hens die. “Cook that hen in tomato sauce tomorrow,” he said. “And make orecchiette to go with it.” We were desperately poor, and his mouth was already watering at the thought of meat cooked in sauce. Mum said, “I don’t want the ragù. I want orecchiette with ricotta.”</p>
 
-    <p>The next day she cooked the hen in sauce and set aside some pasta with ricotta for herself.</p>
+    <p>The next day she cooked the hen in ragù and made orecchiette with ricotta for herself.</p>
 
     <p>Once the food was on the table, Dad, egged on by the enemy, said, “All right, eat your orecchiette with ricotta. But afterwards you’ll eat the meat too!” “No,” she said. “I can’t bring myself to eat a hen we raised.” Dad swore. “Is that why you won’t eat it? Because you evangelists don’t eat the meat of animals that have died?” Even today many people confuse the words “evangelist” and “evangelical”. My father was sure some rule of her new religion was behind it, and he wanted to provoke her.</p>
 

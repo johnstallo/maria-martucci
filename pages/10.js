@@ -7,7 +7,7 @@ export default () => (
     next="/11"
     nextTitle="The Hand Injury">
 
-    <p>One day my mother began to swell up and couldn’t pass water. My father called the doctor, who diagnosed nephritis. By then she was swollen like a balloon. The doctor said she needed to go to hospital straight away. Her life was in danger.</p>
+    <p>One day my mother began to swell up and couldn’t pass water. My father called the doctor, who diagnosed nephritis. By then she was swollen like a balloon. She needed to go to hospital straight away because her life was in danger.</p>
 
     <p>She refused to go. My father, afraid of losing her, tried to persuade her. “I made a covenant with the Lord,” Mum said, “and I mean to keep it. Whether I live or die, may his will be done in me.” He went to find someone with a car to take her to hospital as quickly as possible.</p>
 
