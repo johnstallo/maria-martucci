@@ -3,23 +3,29 @@ import BibleQuote from '../components/BibleQuote'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - The Conversion of a Neighbor"
-    chapterTitle="13. The Conversion of a Neighbor"
+    pageTitle="Maria Martucci - A Neighbour’s Conversion"
+    chapterTitle="13. A Neighbour’s Conversion"
     next="/14"
     nextTitle="Conclusion">
 
-    <p>My mother, as I have mentioned before, was illiterate, but it seemed as if she had a recorder in her head. When she spoke about the Gospel, she could recall many Bible verses and gave a faithful testimony of the Holy Spirit’s work in her. As the Bible says: <BibleQuote>“for the Holy Spirit will teach you in that very hour what you ought to say.” (Luke 12:12; Matthew 10:19)</BibleQuote> My mother never missed an opportunity to speak to others about God, and through her, many people came to know the Truth and accepted Christ into their hearts as their personal Savior. That’s why everyone in town knew her as Maria the Evangelist.</p>
-    
-    <p>I remember once, when she was quite old, a family moved into the apartment directly across from hers. Their front doors faced each other, but she never had the opportunity to speak to them about the Lord! She prayed to God, saying, “Lord, give me the opportunity to talk about You to this family.”</p>
-    
-    <p>One day, she decided to play her tape recorder in the light well that connected to the neighboring apartment. She wanted to listen to hymns and also hoped to pique her neighbor’s curiosity. She played tapes of sermons from the Word of God and raised the volume a little, so that the neighbor could hear what was being played.</p>
-    
-    <p>But time passed, and nothing happened. She repeated this for several more days until, finally, my mother and the new neighbor happened to meet on the landing. The lady greeted her and said, “Ma'am, those tapes you listen to are very beautiful!” My mother replied, “Those tapes speak of Jesus, including the songs. I am a believer of the evangelical faith.” The lady continued, “I would like to listen more closely, but my mother, who is elderly, is against it because she says your group is made up of bad people. However, I really enjoy listening to those words.”</p>
-    
-    <p>My mother replied that she would gladly speak to her mother, even though the neighbor warned her that she might be rudely dismissed. “Don’t worry,” my mother said with her usual gentle persistence, “just let me know when she is around, and I’ll come over. Let’s see what happens.”</p>
-    
-    <p>So, the day came when the two met. My mother knocked on Titina’s door (that was the young lady’s name) and asked if she could borrow some onion. Titina invited her into the kitchen, where her mother was sitting. “Who is this lovely lady?” my mother asked. Titina replied, “This is my mother. Isn’t she beautiful?” The elderly lady then said, “I’m just an old woman, full of ailments.” “But,” my mother responded, “the Lord keeps you young!” One word led to another, and soon my mother began to share the Gospel. The elderly lady listened and eventually said, “What you’re saying is very nice to hear, but I’ve heard that evangelicals are not good people, that they speak ill of the saints, and that they are excommunicated.”</p>
-    
-    <p>To this, my mother responded, “Why don’t you come to church with us one evening so you can hear for yourself what is said?” The elderly lady replied, “I can’t, I can’t even walk.” My mother then offered, “Don’t worry, we’ll take you in the car.” The lady agreed, saying she would come out of curiosity. So, at the first opportunity, both mother and daughter joined my mother and my brother Donato in the car, and they all went to church together. At the end of the service, Titina and her mother said, “People speak so badly about evangelicals, but we didn’t see anything wrong with what you do. On the contrary, we liked it so much that we want to come with you always.” From that day, not only did the two of them give their hearts to the Lord, but also Titina’s husband and their young son, Mimmo. All were saved and baptized in accordance with Jesus’ command: <BibleQuote>“Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.” (Matthew 28:19)</BibleQuote> Glory to God for all the wonderful things He accomplishes!</p>
+    <p>As I’ve mentioned, my mother couldn’t read, but you’d have thought she had a tape recorder in her head. When she spoke about the gospel, she could recall verse after verse of Scripture. It was a faithful witness to the Holy Spirit’s work in her. As the Bible says, <BibleQuote>“The Holy Spirit will teach you at that very hour what you ought to say”</BibleQuote> (Luke 12:12, see also Matthew 10:19). She never missed a chance to speak about God. Through her, many came to know the truth and received Christ into their hearts as their own Saviour. Little wonder the whole town knew her as Maria the evangelist.</p>
+
+    <p>I remember a family moving in across the landing when my mother was already an old woman. Their doors faced each other, but she’d never had a chance to speak to them about the Lord. “Lord,” she prayed, “give me an opportunity to tell this family about you.”</p>
+
+    <p>One day she put her tape recorder by the lightwell the two flats shared. She wanted to listen to some hymns and hoped her neighbour might be curious. She played tapes of sermons too and turned the volume up a little so her neighbour could hear.</p>
+
+    <p>For several days she kept playing the tapes, but nothing happened. Then one day the two women met on the landing. “Those tapes you listen to are lovely!” the neighbour said. “They’re about Jesus,” my mother answered. “The hymns are too. I’m an evangelical Christian.” “I’d like to listen more closely,” said the woman. “But my mother’s getting on in years, and she objects. She says you’re bad people. I do love listening to those words, though.”</p>
+
+    <p>My mother said she’d gladly speak to her mother. The neighbour warned her she might be shown the door. “Don’t worry,” my mother said with her usual gentle persistence. “Just let me know when she comes, and I’ll find an excuse to drop in. We’ll see what happens.”</p>
+
+    <p>So the day came. My mother went to her neighbour’s door and asked whether she could spare a little onion. Titina, for that was the young woman’s name, invited her into the kitchen, where her mother was sitting. “And who is this lovely lady?” my mother asked. “This is my mother. Isn’t she beautiful?” “I’m just an old woman, full of aches and pains,” the older woman said. “Well, the Lord is keeping you young!” my mother replied.</p>
+
+    <p>One word led to another, and soon my mother was speaking about the gospel. The woman listened. “What you say is lovely to hear. But people say evangelicals are bad people, and that in church they speak ill of all the saints. They say you’ve been excommunicated too.”</p>
+
+    <p>“Why don’t you come to church with us one evening and hear for yourself?” my mother asked. “I can’t. I can’t even walk.” “Don’t worry. We’ll take you in the car.” The woman agreed to go, just out of curiosity.</p>
+
+    <p>At the first opportunity, Titina and her mother got into the car with my mother and my brother Donato, and they all went to worship together. Afterwards the two women said, “People say such terrible things about evangelicals, but we saw nothing wrong in anything you did. We liked it so much we want to come with you every time.”</p>
+
+    <p>From that day on, both women gave their hearts to the Lord, as did Titina’s husband and their young son, Mimmo. All of them came to faith and were baptised as Jesus commanded: <BibleQuote>“Go therefore and make disciples of all nations, baptising them in the name of the Father and of the Son and of the Holy Spirit”</BibleQuote> (Matthew 28:19). Glory to God for all the wonderful things he does!</p>
   </ChapterLayout>
 )

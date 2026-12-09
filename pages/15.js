@@ -2,23 +2,31 @@ import ChapterLayout from '../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - Author's Note"
-    chapterTitle="Author's Note"
+    pageTitle="Maria Martucci - Author’s Note"
+    chapterTitle="15. Author’s Note"
     next="/"
     nextTitle="Home">
 
-    <p>I am Maria Annunziata Stallo, a daughter of Cosimo Stallo and Maria Martucci. I was born in Massafra on February 20, 1940. It was during the time of the Second World War, and I grew up in poverty.</p>
-    <p>We were seven children in our family, and because my mother had already converted to the Gospel, I was raised with sound Christian teachings from a young age. My mother tried to instill in us, primarily by example, the love and fear of God, who is worthy of being honored in our lives... especially in adversity, because He is faithful and honors those who honor Him.</p>
-    <p>My mother faced every problem with serenity and unwavering faith in God, and every day we witnessed the Lord’s hand at work in our household, in both great and small matters.</p>
-    <p>This caused a deep love to grow in my heart for this amazing Lord who died on the cross even for me, saving me from eternal death.</p>
-    <p>I am deeply thankful to Him for being at my side throughout my life. Together with my husband, Salvatore Convertino, we have served our God with humility and simplicity in all that He has given us to do; we have proclaimed the Gospel in the towns and in the countryside, and by the grace and work of our Lord, we had the joy of seeing the birth of three churches.</p>
-      
-    <p>God blessed us with six children, and throughout the years we have experienced both moments of joy and times of difficulty, but we can never be sufficiently grateful for the blessings that He has faithfully bestowed upon us.</p>
-    <p>I am now 78 years old, and about ten years ago, a deep desire began to grow in my heart to write down the simple but genuine testimony of my mother—a woman who, even though illiterate, was driven by a strong zeal for her “beloved Savior” (as she would always refer to God), and being filled with the Holy Spirit, she testified of God with words and by example until her very last breath.</p>
-    <p>I prayed earnestly for the Lord's guidance and began to write down in a diary all that I could remember about my mother's life. The purpose of this work is to make known to a new generation the faithful dedication of this woman’s service to the Lord and how He used her for the salvation of many souls.</p>
-    <p>Throughout her life, my mother never missed an opportunity to share about her mighty Lord and Savior. Now that she can no longer do so, may this little book continue to declare that only in Christ Jesus is there salvation, comfort, and freedom.</p>
-    <p>May the Lord of Glory continue to save men and women in this generation for His faithful service.</p>
-    <p><b>Maria Annunziata Stallo</b>
-    <br/>2016</p>
+    <p>My name is Maria Annunziata Stallo. I’m the daughter of Cosimo Stallo and Maria Martucci. I was born in Massafra on 20 February 1940, during the war, and I grew up in poverty.</p>
+
+    <p>There were seven of us children. By the time I was born, my mother had already come to faith in the gospel, so I grew up with sound Christian teaching. Above all, it was through her example that Mum taught us to love and fear God. He deserves our honour at all times, especially when things are hard. He is faithful and always honours those who honour him.</p>
+
+    <p>Whatever trouble came, she met it calmly and entrusted it to him with simple faith. Day after day we saw the Lord at work in our home, in little things as well as great ones.</p>
+
+    <p>That was how I came to love this great Lord who died on the cross for me too and saved me from eternal death.</p>
+
+    <p>I’m deeply grateful to him for staying beside me all my life. My husband, Salvatore Convertino, and I have served our God humbly and simply in whatever he has given us to do. We’ve taken the message of salvation to towns and out into the countryside. Through the Lord’s grace and his work, we’ve had the joy of seeing three congregations come into being.</p>
+
+    <p>God gave us six children. We’ve known joy and hardship over the years, and we can never thank him enough for the blessings he has so faithfully given us.</p>
+
+    <p>About ten years ago, I began to feel a longing to write down my mother’s simple, heartfelt testimony. She couldn’t read or write, but she was filled with the Holy Spirit and had such a love for her “beloved Saviour”, as she always called him. In all she said and in the way she lived, she bore witness to him until her last breath.</p>
+
+    <p>I prayed earnestly for the Lord to guide me and began keeping a diary. I tried to write down everything I could remember about my mother’s life. I wanted a new generation to know how faithfully this woman served the Lord and how he used her to bring so many people to salvation.</p>
+
+    <p>All her life my mother took every opportunity to speak of her mighty Lord and Saviour. Now that she can no longer tell people about him herself, may this little book carry on telling people that in Christ Jesus alone there is salvation, comfort and freedom.</p>
+
+    <p>May the Lord of glory continue to save men and women who will serve him faithfully in this generation too.</p>
+
+    <p><b>Maria Annunziata Stallo</b><br />2016</p>
   </ChapterLayout>
 )

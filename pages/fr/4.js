@@ -1,4 +1,5 @@
 import ChapterLayout from '../../components/ChapterLayout'
+import EditorialNote from '../../components/EditorialNote'
 
 export default () => (
   <ChapterLayout
@@ -22,7 +23,9 @@ export default () => (
     <p>Ma mère, à ce moment-là, dit : “Cosimo, comment veux-tu que je les prépare ? Frits ou rôtis ?” “Comme tu veux, ça m'est égal,” répondit-il. Il prit une bouteille vide et alla chercher du vin.</p>
     <p>Ma mère, avec la patience et la force que le Seigneur lui donnait, se dit en elle-même : “Je vais les préparer moitié frits et moitié rôtis, pour éviter toute dispute.” Elle alluma le feu (car à cette époque, il n'y avait pas encore de four à la maison), prépara la viande et, pendant ce temps, mon père arriva et dit : “Réveille les enfants : ils doivent manger avec nous.” Ainsi, nous mangeâmes tous tranquillement, et il n'y eut aucune dispute.</p>
     <p>Quelques jours plus tard, mon père confessa à maman : “Tu as un point de plus que le diable, car lorsque j'ai apporté les foies crus l'autre soir, toi, au lieu d'être en colère pour ce qui s'était passé au déjeuner, tu les as quand même préparés. Moi, au contraire, je m'attendais à ce que tu ne les cuisines pas et j'étais prêt à te donner une bonne raclée ! Comme toujours, au lieu de cela, tu t'es bien comportée.” À ce moment-là, maman dit : “Ce n'est pas moi qui me suis bien comportée, mais c'est grâce à ce Jésus en qui je crois et que, au contraire, tu maltraites !”</p>
-    <p><i>[Note : Maria a agi en conscience devant Dieu, en refusant de manger la viande de la poule qui était morte sans avoir été égorgée. Elle était sincère lorsqu'elle disait ne pas vouloir manger la poule qu'elle avait élevée, mais en même temps, elle savait que manger un animal mort de cette manière offensait le Seigneur et Ses lois. En effet, la Bible rapporte clairement l'interdiction divine de boire ou de manger le sang des animaux. (Lévitique 17:14 ; Actes 15:29)]</i></p>
+    <EditorialNote label="Note éditoriale">
+      <p>Maria a agi en conscience devant Dieu, en refusant de manger la viande de la poule qui était morte sans avoir été égorgée. Elle était sincère lorsqu'elle disait ne pas vouloir manger la poule qu'elle avait élevée, mais en même temps, elle savait que manger un animal mort de cette manière offensait le Seigneur et Ses lois. En effet, la Bible rapporte clairement l'interdiction divine de boire ou de manger le sang des animaux. (Lévitique 17:14 ; Actes 15:29)</p>
+    </EditorialNote>
 
   </ChapterLayout>
 )

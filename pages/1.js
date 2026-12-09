@@ -6,17 +6,17 @@ export default () => (
     pageTitle="Maria Martucci - Introduction"
     chapterTitle="1. Introduction"
     next="/2"
-    nextTitle="My mother's conversion">
-    
-    <p>My mother, Maria Martucci, was born to Martucci Donato and Lattarulo Rosa Antonia in Mottola, a town in the province of Taranto, on 16th September 1909. Theirs was a large family; her mother worked at home as a seamstress so, as the eldest daughter, the housework and care of the younger brothers were entrusted to Maria who worked with commitment and joy.</p>
+    nextTitle="My Mother’s Conversion">
 
-    <p>My father, Cosimo Stallo, was born to Giovanni Stallo and Maria Annunziata Mellone on 2nd November 1905 in Massafra. His was a poor family. Cosimo was only 17 years old when his father was hit by a train on his way to work and died.</p>
+    <p>My mother, Maria Martucci, was born on 16 September 1909 in Mottola, a town in the province of Taranto. Her parents were Donato Martucci and Rosa Antonia Lattarulo. There were many children in the family, and her mother worked from home as a seamstress. As the eldest daughter, Maria kept house and looked after the younger children. She put her heart into the work and did it gladly.</p>
 
-    <p>Being the only boy out of five children - Antonia, Cosimo, Lucia, Leonarda and Pompea - from that moment on, my father began to take care of his home, taking the place and responsibility as the head of the family and real breadwinner.</p>
-        
-    <p>When my mother was 20 years old, on November 10, 1929, my parents married and settled in Mottola.</p>
+    <p>She was nineteen when she became engaged to my father, Cosimo Stallo. He came from a poor family and was born in Massafra on 2 November 1905 to Giovanni Stallo and Maria Annunziata Mellone. My paternal grandmother was widowed when my father was only seventeen. My grandfather was on his way to work with his cart when he was struck by a train and killed.</p>
 
-    <p>They had three children in the early years of their marriage: a girl and two boys. Sadly, an infectious disease struck the family, claiming the lives of their first two children. After this profound loss, my parents decided to move to my father's hometown of Massafra in 1936, along with their youngest child, Giovanni, who was about two years old at the time.</p>
+    <p>From then on, my father took responsibility for the household. He was the only son among five children: Antonia, Cosimo, Lucia, Leonarda and Pompea.</p>
+
+    <p>My parents married on 10 November 1929, when my mother was twenty, and made their home in Mottola.</p>
+
+    <p>My parents’ first three children were born in Mottola, a girl and two boys. Their first two children caught an infectious disease and died soon afterwards. I no longer remember what the illness was. After that terrible loss, my parents decided to move to Massafra, my father’s home town, with their youngest, Giovanni. He was born in 1934 and was about two when they moved in 1936.</p>
 
     <Photo src="../static/maria-martucci-cosimo-stallo.jpg" caption="My parents, Maria Martucci and Cosimo Stallo (1980)" />
   </ChapterLayout>

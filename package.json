@@ -8,10 +8,11 @@
     "dev": "next",
     "build": "next build",
     "start": "next start",
-    "export": "next export"
+    "export": "next export",
+    "vercel-build": "NODE_OPTIONS=--openssl-legacy-provider npm run build && npm run export"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "keywords": [],
   "author": "",
