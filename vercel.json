@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "public": false,
+  "framework": null,
+  "buildCommand": "NODE_OPTIONS=--openssl-legacy-provider npm run build && npm run export",
+  "outputDirectory": "out",
+  "cleanUrls": true
+}
