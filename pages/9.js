@@ -15,7 +15,7 @@ export default () => (
 
     <p>Days went by. Mum was too weak to get out of bed, but her thoughts were with the believers who had gathered to pray at Aunt Lucia’s house. She asked the Lord to send the Holy Spirit upon them. As she prayed, she saw a young man dressed in white. He passed his hand over the back of her shoulder and across her chest. “Get up,” he said. “Go and pray with them!” At once she felt stronger. She got up, dressed and went to my aunt’s house.</p>
 
-    <p>She slipped in on tiptoe, hoping no one would notice her. There she had another vision. A cloud of blood hung over the believers, and something like a ball of light moved within it. Mum knelt. At last she could hold back no longer. “Brothers and sisters, seek the Lord with all your heart. This morning he is baptising with the Holy Spirit.”</p>
+    <p>She slipped in on tiptoe, hoping no one would notice her. There she had another vision. A cloud of blood covered the believers, and something like a ball of light moved within it. Mum knelt. At last she could hold back no longer. “Brothers and sisters, seek the Lord with all your heart. This morning he is baptising with the Holy Spirit.”</p>
 
     <p>And that morning the Holy Spirit did come upon them as on the day of Pentecost. Several began to speak in other tongues and were baptised in the Holy Spirit!</p>
 

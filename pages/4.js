@@ -31,6 +31,6 @@ export default () => (
 
     <p>A few days later Dad admitted, “You’re one up on the devil. When I brought those raw livers home, I thought you’d still be angry about lunch and refuse to cook them. I was ready to give you a beating. But you cooked them anyway. You did right, as you always do.” Mum answered, “It’s thanks to Jesus that I could do that. The very Jesus I believe in and you treat so badly!”</p>
 
-    <p><i>Maria acted according to her conscience before God. She meant what she said about finding it hard to eat a hen she had raised. She also believed it would offend the Lord to eat an animal that had died without its blood being drained. Scripture records God’s command against consuming the blood of animals (Leviticus 17:14 and Acts 15:29).</i></p>
+    <p><i>Maria acted according to her conscience before God. She meant what she said about finding it hard to eat a hen she had raised. The hen had died without its throat being cut. She also knew that eating an animal that had died that way would offend the Lord and go against his law. Scripture records God’s command against consuming the blood of animals (Leviticus 17:14 and Acts 15:29).</i></p>
   </ChapterLayout>
 )

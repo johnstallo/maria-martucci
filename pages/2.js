@@ -9,7 +9,7 @@ export default () => (
     next="/3"
     nextTitle="A Hard Trial">
 
-    <p>When the housework was done, or when it was very hot, my mother liked to sit outside our front door. One day a young man stopped next door and greeted the woman who lived there. Had he said “pace”, meaning “peace”, or “paccj”, which in the dialect of Massafra means “crazy”? Mum turned to her mother-in-law. “Mamma, did you hear that young man? Did he say ‘pace’ or ‘paccj’?”</p>
+    <p>When the housework was done, or when it was very hot, my mother liked to sit outside our front door. One day a young man stopped next door and said to the woman who lived there, “Pace!” Had he said “pace”, meaning “peace”, or “paccj”, which in the dialect of Massafra means “crazy”? Mum turned to her mother-in-law. “Mamma, did you hear that young man? Did he say ‘pace’ or ‘paccj’?”</p>
 
     <p>“My dear girl, have nothing to do with those people,” she replied. “They’ve been excommunicated. They have no love for the saints!”</p>
 
@@ -25,7 +25,7 @@ export default () => (
 
     <p>The young man who had greeted Angela Maria was Paolo Spada. He couldn’t read either, so he joined the women to listen to the Word of God. Then all three would pray together. The Lord began to bless them.</p>
 
-    <p>In 1937 my mother had another son, Donato. In those days the Fascists in Italy persecuted Pentecostal Christians, and believers also faced persecution from the clergy. Massafra had no Pentecostal church. The few evangelical believers in town met at Angela Maria’s house.</p>
+    <p>In 1937 my mother had another son, whom she named Donato. In those days the Fascists in Italy persecuted Pentecostal Christians, and believers also faced persecution from the clergy. Massafra had no Pentecostal church. The few evangelical believers in town met at Angela Maria’s house.</p>
 
     <p>Mum sometimes went back to Mottola to see her family. There was a Baptist church there, and she attended whenever she visited. Before long, Brother Pola, a preacher from Ginosa, began coming to Massafra.</p>
 
@@ -41,7 +41,7 @@ export default () => (
 
     <p>The Second World War was under way, and food was hard to come by, especially for poorer families. We could buy little beyond flour and a few essentials. The town issued ration cards, and our allowance depended on how many of us there were at home. Everything was measured out, and there was so little. We knew what it was to be hungry.</p>
 
-    <p>In 1942 my mother had another son, Antonio. Our family kept growing and there was less and less to eat. Mum always prayed that the Lord would give us what we needed.</p>
+    <p>In 1942 my mother had another son, whom she named Antonio. Our family kept growing and there was less and less to eat. Mum always prayed that the Lord would give us what we needed.</p>
 
     <p>I remember my brother Donato, who was about five, saying, “I’m hungry!” Mum answered, “The Lord will provide, and we’ll eat.” “Then let’s ask him!” he said.</p>
 

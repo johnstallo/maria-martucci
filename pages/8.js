@@ -17,13 +17,13 @@ export default () => (
 
     <p>Dad had bought half a kilo of tobacco leaves from one of Mum’s brothers, who grew tobacco for a landowner from Palagiano. Dad would shred the leaves and roll his own cigarettes.</p>
 
-    <p>Mum and my aunt bundled the tobacco into a tea towel, tied it up, dug a hole under the woodpile and buried it. Then they cleaned the house from top to bottom. They even checked Dad’s jacket pockets and scrubbed everything until the smell was quite gone.</p>
+    <p>Mum and my aunt bundled the tobacco into a tea towel, tied it up, dug a hole under the woodpile and buried it. Then they cleaned the house from top to bottom. They even checked Dad’s jacket pockets. They disinfected the whole place until the smell of tobacco was quite gone.</p>
 
     <p>Just then two officers from the financial police knocked. “Does Cosimo Stallo live here?” As soon as Mum said yes, they came in without another word and searched the house. They even stripped the beds to examine the mattresses. When they had been through every corner, they looked at each other. “There’s not a trace of what we came for.” And off they went.</p>
 
     <p>As they were leaving, Dad came up with a load of firewood on his bicycle. One look at the men and he dropped his load. “They’re going to arrest me!” he thought.</p>
 
-    <p>Mum told him everything. “Don’t worry. Do you see how great our God is? The Lord knows we haven’t stolen anything from anyone.” That day Dad said, “Lord, you’ve kept me out of prison. From today I never want to smoke again!” He burned the tobacco and kept his promise for the rest of his life. Glory to God! After all those years of asking the Lord for strength to give up smoking, this was how God answered.</p>
+    <p>Mum told him everything. “Don’t worry. Do you see how great our God is? The Lord knows we haven’t stolen anything from anyone.” That day Dad said, “Lord, you’ve kept me out of prison. From today I never want to smoke again!” He burned the tobacco and kept his promise until the Lord called him home. Glory to God! After all those years of asking the Lord for strength to give up smoking, this was how God answered.</p>
 
     <p>Less than a month later a horse-drawn cart, the kind we called a <i>sciaraballo</i>, pulled up at our house. The driver was the owner of the tobacco plantation where my uncle worked. He had come to apologise. “I doubted you, and I doubted Pietro too,” he said. Pietro was my uncle. “I thought you were selling tobacco on the black market. I was the one who sent the officers. Pietro told me he’d sold you half a kilo, but I didn’t believe him. I’ve brought you something to eat, to thank you and above all to apologise.” He had brought pulses, almonds, dried figs and much else besides.</p>
 

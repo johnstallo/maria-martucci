@@ -7,7 +7,7 @@ export default () => (
     next="/6"
     nextTitle="The Church in Massafra">
 
-    <p>For two years my brother was ill, and for two years my mother endured the suffering and the taunts. On a bitterly cold night, 25 February, she knelt beside her bed as she always did before turning in. She was worn down by grief and by the insults. Even her own mother blamed Gino’s illness on her newfound faith. That night she told the Lord she would wrestle with him until he answered. She wept and begged him to show her mercy and heal her child.</p>
+    <p>For two years my brother was ill, and for two years my mother endured the suffering and the taunts. On a bitterly cold night, 25 February, she knelt beside her bed as she always did before turning in. She was worn down by grief and by the insults. Even her own mother blamed Gino’s illness on her newfound faith. That night she told the Lord that if he didn’t answer her, she would quarrel with him. She wept and begged him to show her mercy and heal her child.</p>
 
     <p>At last she lay down. Half asleep, she heard a beautiful, gentle voice calling her. “Maria, get up and call on my name, and I will show you mercy.” Cold as it was, she got up. Her heart was warm with the Holy Spirit. She knelt by Gino’s cradle and prayed with all her heart.</p>
 
@@ -23,6 +23,6 @@ export default () => (
 
     <p>That night Mum made a vow. “Lord, whatever illness comes upon me from now on, you will be my doctor and my medicine.”</p>
 
-    <p>That day God healed Gino and saved my father and nearly all the relatives on both sides of our family from the sickness of sin. Many of our neighbours came to faith too, and by God’s grace people continued turning to him for a long time afterwards. Just as the Lord worked through the apostles under persecution (Acts 19:20), my mother’s faith grew stronger with every insult. All the glory belongs to God. Even in those hard days he was saving people and baptising them in the Holy Spirit.</p>
+    <p>That day God healed Gino and saved my father and nearly all the relatives on both sides of our family from the sickness of sin. Many of our neighbours came to faith too, and by God’s grace people continued turning to him for a long time afterwards. The more the apostles were persecuted, the more the Lord worked through them (Acts 19:20). In the same way, the more my mother was insulted and reviled, the stronger her faith grew. All the glory belongs to God. Even in those hard days he was saving people and baptising them in the Holy Spirit.</p>
   </ChapterLayout>
 )

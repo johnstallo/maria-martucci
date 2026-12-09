@@ -11,7 +11,7 @@ export default () => (
 
     <p>In 1947, after Gino was healed, my father came to faith in the gospel.</p>
 
-    <p>As I’ve said, whenever Mum visited her family in Mottola, she went to the Baptist church to hear the Word of God preached. Massafra still had no established evangelical congregation, so she asked the Baptist pastor to come and preach to the believers there. Since his conversion, Dad could hardly wait to go to worship in Mottola himself, to pray and hear the gospel alongside his wife. The pastor began coming to our house from time to time. Brother Michele Andrisani from Matera and Brother Raffaele Pignone from Bari also offered to come and lead services.</p>
+    <p>As I’ve said, whenever Mum visited her family in Mottola, she went to the Baptist church to hear the Word of God preached. Massafra still had no established evangelical congregation, so she asked the Baptist pastor to come and preach to the believers there. Since his conversion, Dad no longer forbade Mum to go. In fact, he could hardly wait to go to worship in Mottola himself, to pray and hear the gospel alongside his wife. The pastor began coming to our house from time to time. Brother Michele Andrisani from Matera and Brother Raffaele Pignone from Bari also offered to come and lead services.</p>
 
     <p>In 1947 my parents had another daughter, the little sister I’d waited so long for. They called her Antonia Rosa. She was the first of us children who wasn’t baptised as a baby in the Catholic tradition.</p>
 
@@ -23,7 +23,7 @@ export default () => (
 
     <p>In 1949 and 1950 the visits became more regular, and Brother Francesco Giancaspero began coming from Triggiano, in the province of Bari.</p>
 
-    <p>One visit in particular stays with me. A group of young Catholics had heard about our meetings. They came pretending to listen, with pebbles already in their hands, ready to throw. The pastor began reading Isaiah 40:3: <BibleQuote>“A voice cries: ‘In the wilderness prepare the way of the Lord; make straight in the desert a highway for our God.’”</BibleQuote> One of the young men, Salvatore Convertino, taught the Catholic catechism. He recognised the passage as Scripture and stopped the others from throwing their stones.</p>
+    <p>One visit in particular stays with me. A group of young Catholics had heard about our meetings. They pretended they had come to listen. They had come to make fun of us, and already had pebbles in their hands, ready to throw. The pastor began reading Isaiah 40:3: <BibleQuote>“A voice cries: ‘In the wilderness prepare the way of the Lord; make straight in the desert a highway for our God.’”</BibleQuote> One of the young men, Salvatore Convertino, taught the Catholic catechism. He recognised the passage as Scripture and stopped the others from throwing their stones.</p>
 
     <p>Afterwards the young men stayed to argue. Salvatore challenged Mum about idols and statues. On the chest of drawers behind our pulpit, which was really just a table, sat a rag doll. It was mine. I was about nine.</p>
 

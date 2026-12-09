@@ -21,9 +21,9 @@ export default () => (
 
     <p>I’m now seventy-eight. About ten years ago I began to feel a longing to write down my mother’s simple, heartfelt testimony. She couldn’t read or write, but she was filled with the Holy Spirit and had such a love for her “beloved Saviour”, as she always called him. In all she said and in the way she lived, she bore witness to him until her last breath.</p>
 
-    <p>I prayed earnestly for the Lord to guide me and began keeping a diary, writing down all I could remember of my mother’s life. I wanted a new generation to know how faithfully this woman served the Lord and how he used her to bring so many people to salvation.</p>
+    <p>I prayed earnestly for the Lord to guide me and began keeping a diary. I tried to write down everything I could remember about my mother’s life. I wanted a new generation to know how faithfully this woman served the Lord and how he used her to bring so many people to salvation.</p>
 
-    <p>All her life my mother took every opportunity to speak of her mighty Lord and Saviour. Now that she can no longer speak, may this little book carry on telling people that in Christ Jesus alone there is salvation, comfort and freedom.</p>
+    <p>All her life my mother took every opportunity to speak of her mighty Lord and Saviour. Now that she can no longer tell people about him herself, may this little book carry on telling people that in Christ Jesus alone there is salvation, comfort and freedom.</p>
 
     <p>May the Lord of glory continue to save men and women who will serve him faithfully in this generation too.</p>
 

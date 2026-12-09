@@ -16,7 +16,7 @@ export default () => (
 
     <p>My parents married on 10 November 1929, when my mother was twenty, and made their home in Mottola.</p>
 
-    <p>My parents’ first two children were born in Mottola. Both caught an infectious disease and died soon afterwards. I no longer remember what the illness was. After such a loss, my parents decided to move to Massafra, my father’s home town. It was 1936, and little Giovanni, born in 1934, was about two years old.</p>
+    <p>My parents’ first three children were born in Mottola, a girl and two boys. Their first two children caught an infectious disease and died soon afterwards. I no longer remember what the illness was. After that terrible loss, my parents decided to move to Massafra, my father’s home town, with their youngest, Giovanni. He was born in 1934 and was about two when they moved in 1936.</p>
 
     <Photo src="../static/maria-martucci-cosimo-stallo.jpg" caption="My parents, Maria Martucci and Cosimo Stallo (1980)" />
   </ChapterLayout>

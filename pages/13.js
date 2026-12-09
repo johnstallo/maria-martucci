@@ -14,18 +14,18 @@ export default () => (
 
     <p>One day she put her tape recorder by the lightwell the two flats shared. She wanted to listen to some hymns and hoped her neighbour might be curious. She played tapes of sermons too and turned the volume up a little so her neighbour could hear.</p>
 
-    <p>For several days nothing happened. Then the two met on the landing. “Those tapes you listen to are lovely!” the neighbour said. “They’re about Jesus,” Mum answered. “The hymns are too. I’m an evangelical Christian.” “I’d like to listen more closely,” said the woman. “But my mother’s getting on in years, and she objects. She says you’re bad people. I do love listening to those words, though.”</p>
+    <p>For several days she kept playing the tapes, but nothing happened. Then one day the two women met on the landing. “Those tapes you listen to are lovely!” the neighbour said. “They’re about Jesus,” Mum answered. “The hymns are too. I’m an evangelical Christian.” “I’d like to listen more closely,” said the woman. “But my mother’s getting on in years, and she objects. She says you’re bad people. I do love listening to those words, though.”</p>
 
     <p>Mum said she’d gladly speak to her mother. The neighbour warned her she might be shown the door. “Don’t worry,” Mum said with her usual gentle persistence. “Just let me know when she comes, and I’ll find an excuse to drop in. We’ll see what happens.”</p>
 
     <p>So the day came. Mum knocked at her neighbour’s door to ask whether she could spare a little onion. Titina, for that was the young woman’s name, invited her into the kitchen, where her mother was sitting. “And who is this lovely lady?” Mum asked. “This is my mother. Isn’t she beautiful?” “I’m just an old woman, full of aches and pains,” the older woman said. “Well, the Lord is keeping you young!” Mum replied.</p>
 
-    <p>One word led to another, and soon Mum was speaking about the gospel. The woman listened. “What you say is lovely to hear. But people say evangelicals are bad people who speak ill of all the saints in their church. They say you’ve been excommunicated too.”</p>
+    <p>One word led to another, and soon Mum was speaking about the gospel. The woman listened. “What you say is lovely to hear. But people say evangelicals are bad people, and that in church they speak ill of all the saints. They say you’ve been excommunicated too.”</p>
 
     <p>“Why don’t you come to church with us one evening and hear for yourself?” Mum asked. “I can’t. I can hardly walk.” “Don’t worry. We’ll take you in the car.” The woman agreed to go, just out of curiosity.</p>
 
     <p>At the first opportunity, Titina and her mother got into the car with Mum and my brother Donato, and they all went to worship together. Afterwards the two women said, “People say such terrible things about evangelicals, but we saw nothing wrong in anything you did. We liked it so much we want to come with you every time.”</p>
 
-    <p>In the days that followed, both women gave their hearts to the Lord, as did Titina’s husband and their young son, Mimmo. All of them came to faith and were baptised as Jesus commanded: <BibleQuote>“Go therefore and make disciples of all nations, baptising them in the name of the Father and of the Son and of the Holy Spirit”</BibleQuote> (Matthew 28:19). Glory to God for all the wonderful things he does!</p>
+    <p>From that day on, both women gave their hearts to the Lord, as did Titina’s husband and their young son, Mimmo. All of them came to faith and were baptised as Jesus commanded: <BibleQuote>“Go therefore and make disciples of all nations, baptising them in the name of the Father and of the Son and of the Holy Spirit”</BibleQuote> (Matthew 28:19). Glory to God for all the wonderful things he does!</p>
   </ChapterLayout>
 )

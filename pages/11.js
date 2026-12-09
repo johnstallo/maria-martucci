@@ -9,7 +9,7 @@ export default () => (
 
     <p>One day Mum fell down the stairs and hurt her hand and arm. Dad urged her to go to hospital for X-rays to see whether she’d broken a bone. As usual she refused, afraid they would give her medicine. Her arm and hand swelled up and turned black. She bandaged them, and because it hurt to let her arm hang down, she tied a scarf around her neck to hold it bent.</p>
 
-    <p>One of Dad’s cousins, a doctor, came to visit. He knew Mum’s story. “<i>Commare</i> Maria,” he said, using a familiar term of affection, “what happened to your arm?” “I fell down the stairs and tumbled down every last one! Thank God, it was nothing serious.” “Who put that splint and bandage on?” “I prayed and felt this was what I should do. I’m sure the Lord helped me. Whatever happens, may his will be done.” He looked at her black, swollen hand. “I advise you to go to hospital and have it treated. Otherwise you could lose that hand.”</p>
+    <p>One of Dad’s cousins, a doctor, came to visit. He knew Mum’s story. “<i>Commare</i> Maria,” he said, using a familiar term of affection, “what happened to your arm?” “I fell down the stairs and tumbled down every last one! Thank God, it was nothing serious.” “Who put that splint and bandage on?” “I prayed and felt this was what I should do. I’m sure the Lord helped me. Whatever happens, may his will be done.” He looked at her black, swollen hand. “I advise you to go to hospital and have it treated. Otherwise your hand may have to be amputated.”</p>
 
     <p>“The Lord can set bones too,” Mum replied. “If it’s his will for me to die, I’m content with that. I’ll go to be with him.” The doctor looked taken aback and perhaps a little annoyed. “Do as you please,” he said, and left.</p>
 

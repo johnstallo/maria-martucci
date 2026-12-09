@@ -36,7 +36,7 @@ export default () => (
 
     <p>At Mass on Sunday morning the priest addressed his congregation. “Listen carefully. What I have to say is important. At 7 Via Maroncelli lives a woman named Maria Martucci. She has six children and a husband too ill with malaria to work. This woman has been excommunicated. Don’t even walk past her house. She was offered a job in the nursery kitchen and turned it down because she would not go to confession before starting work. She says she confesses only to her God. Be careful even about walking down that street.”</p>
 
-    <p>Early on Monday Scalina sent for Mum. “Listen, Maria. I’ve let you buy on credit until now, but I can’t do it any longer. I want the whole bill settled. I’m sorry to have to say this, but you had the chance to work at the nursery and you turned it down rather than go to confession. I want you to pay me now.” Scalina felt she’d been taken for a fool. I think she was probably afraid of the priest and his words too.</p>
+    <p>Early on Monday Scalina sent for Mum. “Listen, Maria. I’ve let you buy on credit until now, but I can’t do it any longer. I want the whole bill settled. I’m sorry to have to say this, but you had the chance to work at the nursery and you turned it down rather than go to confession. I want you to pay me now.” Scalina felt cheated and made a fool of. I think she was probably afraid of the priest and his words too.</p>
 
     <p>“Scalina, I badly needed that job,” Mum answered. “I turned it down because the Lord tells us to trust in Christ alone for forgiveness. Only he can forgive our sins and wipe them away before God. The priest is a man. God hasn’t given him that power or that charge (see 1 John 1:9 and Psalm 32:5). Don’t worry. The Lord I trust will help me, and I’ll pay you back to the last centesimo.”</p>
 
@@ -58,7 +58,7 @@ export default () => (
 
     <p>The next morning Mum’s companion took her to the home of Brother Sabino, the pastor in Modugno. “Sister Maria! What brings you to Modugno?” asked Brother Giancaspero. Mum told him the whole story, from the job and the priest to the shopkeeper and the vision.</p>
 
-    <p>“Come to the service tonight,” he said. “Afterwards we’ll see what we can do.” That evening the pastor invited her to speak. With a glad heart she told them what the Lord had done in our home and recalled many other times he had helped her. The whole church shared her joy at the wonderful things the Lord had done.</p>
+    <p>“Come to the service tonight,” he said. “Afterwards we’ll see what we can do.” That evening the pastor invited her to speak. With a glad heart she told them what the Lord had done in our home and recalled many other times he had helped her. The Lord blessed the whole church, and everyone rejoiced at the wonderful things he had done.</p>
 
     <p>At the end of the service the congregation collected a generous sum for Mum, and plenty of food besides. She thanked the Lord and everyone there. “Now I’d like you to come back to Massafra with me,” she told Brother Giancaspero, “and come with me to see Scalina, the shopkeeper.”</p>
 
