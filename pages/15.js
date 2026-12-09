@@ -19,7 +19,7 @@ export default () => (
 
     <p>God gave us six children. We’ve known joy and hardship over the years, and we can never thank him enough for the blessings he has so faithfully given us.</p>
 
-    <p>I’m now seventy-eight. About ten years ago I began to feel a longing to write down my mother’s simple, heartfelt testimony. She couldn’t read or write, but she was filled with the Holy Spirit and had such a love for her “beloved Saviour”, as she always called him. In all she said and in the way she lived, she bore witness to him until her last breath.</p>
+    <p>About ten years ago, I began to feel a longing to write down my mother’s simple, heartfelt testimony. She couldn’t read or write, but she was filled with the Holy Spirit and had such a love for her “beloved Saviour”, as she always called him. In all she said and in the way she lived, she bore witness to him until her last breath.</p>
 
     <p>I prayed earnestly for the Lord to guide me and began keeping a diary. I tried to write down everything I could remember about my mother’s life. I wanted a new generation to know how faithfully this woman served the Lord and how he used her to bring so many people to salvation.</p>
 
