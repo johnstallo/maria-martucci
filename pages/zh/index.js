@@ -25,8 +25,6 @@ const Index = () => (
     <Hero subtitle="一个关于爱与信仰上帝的故事" author="作者：玛利亚·安努齐亚塔·斯塔罗" />
     <Layout>
       <ContentLayout>
-        <p>玛利亚·安努齐亚塔·斯塔罗讲述母亲玛利亚·马图奇的一生，以及一家人在意大利南部莫托拉和马萨夫拉的基督信仰历程。</p>
-        <p><a href="/zh/1">阅读引言</a> · <a href="/zh/6">马萨夫拉福音派教会的起源</a></p>
         <ChapterPreview title="1. 引言" chapterRef="zh/1" />
         <ChapterPreview title="2. 我母亲的皈依" chapterRef="zh/2" />
         <ChapterPreview title="3. 烈火考验" chapterRef="zh/3" />

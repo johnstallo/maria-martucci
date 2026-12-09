@@ -26,8 +26,6 @@ const Index = () => (
 
     <Layout>
       <ContentLayout>
-        <p>Maria Annunziata Stallo tells the story of her mother, Maria Martucci, and her family’s Christian faith in Mottola and Massafra, in southern Italy.</p>
-        <p><a href="/1">Read the introduction</a> · <a href="/6">The early evangelical church in Massafra</a></p>
         <ChapterPreview title="1. Introduction" chapterRef="1" />
         <ChapterPreview title="2. My Mother’s Conversion" chapterRef="2" />
         <ChapterPreview title="3. A Hard Trial" chapterRef="3" />

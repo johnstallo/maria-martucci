@@ -25,8 +25,6 @@ const Index = () => (
     <Hero subtitle="Une histoire d'amour et de confiance en Dieu" author="par Maria Annunziata Stallo" />
     <Layout>
       <ContentLayout>
-        <p>Maria Annunziata Stallo raconte la vie de sa mère, Maria Martucci, et le cheminement de foi de sa famille à Mottola et à Massafra, dans le sud de l’Italie.</p>
-        <p><a href="/fr/1">Lire l’introduction</a> · <a href="/fr/6">Les débuts de l’Église évangélique à Massafra</a></p>
         <ChapterPreview title="1. Introduction" chapterRef="fr/1" />
         <ChapterPreview title="2. La Conversion de Ma Mère" chapterRef="fr/2" />
         <ChapterPreview title="3. L'Épreuve Dure" chapterRef="fr/3" />
