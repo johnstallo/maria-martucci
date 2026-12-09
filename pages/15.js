@@ -11,7 +11,7 @@ export default () => (
 
     <p>There were seven of us children. By the time I was born, my mother had already come to faith in the gospel, so I grew up with sound Christian teaching. Above all, it was through her example that Mum taught us to love and fear God. He deserves our honour at all times, especially when things are hard. He is faithful and always honours those who honour him.</p>
 
-    <p>Whatever trouble came, Mum met it calmly and entrusted it to him with simple faith. Day after day we saw the Lord at work in our home, in little things as well as great ones.</p>
+    <p>Whatever trouble came, she met it calmly and entrusted it to him with simple faith. Day after day we saw the Lord at work in our home, in little things as well as great ones.</p>
 
     <p>That was how I came to love this great Lord who died on the cross for me too and saved me from eternal death.</p>
 

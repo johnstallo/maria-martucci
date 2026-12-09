@@ -47,7 +47,7 @@ export default () => (
       and one day come to you on high.
     </i></p>
 
-    <p>Towards the end of her life Mum would tell us children, “When the Lord calls me, please stay faithful to him always. Don’t weep for me. I’m going to meet the Lord, my beloved Saviour. When you miss me, think of me sitting at the great King’s table with Abraham, Isaac, Jacob and all the saints. Some I’ve known, and some I’ve yet to meet. We’ll all sit down at that table and rejoice together for ever.”</p>
+    <p>Towards the end of her life my mother would tell us children, “When the Lord calls me, please stay faithful to him always. Don’t weep for me. I’m going to meet the Lord, my beloved Saviour. When you miss me, think of me sitting at the great King’s table with Abraham, Isaac, Jacob and all the saints. Some I’ve known, and some I’ve yet to meet. We’ll all sit down at that table and rejoice together for ever.”</p>
 
     <p>In her last days one of my sons-in-law went to see her. By then she was always in bed and could scarcely speak. In the faintest voice she said, “My son, how many times have you heard about Jesus? Think of it. When he died on the cross, they put a crown of thorns on his head. He did that for us sinners! And if we’re faithful to him, the crown he gives us will be gold!”</p>
 

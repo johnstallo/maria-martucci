@@ -13,9 +13,9 @@ export default () => (
 
     <p>“Lord, you know my name. I know it was you who called me. You told me to call on your name and you would show me mercy. Please, Lord, do your work tonight. Make yourself known to those who don’t know you. You are the living and true God, the King of kings, the Physician of physicians. Do whatever you will, but please, Lord, bring this ordeal to an end. Give me back my son as he was, or take him to be with you!”</p>
 
-    <p>As she prayed and wept, Dad called out, “Will you stop! Haven’t you had enough of praying to the devil?”</p>
+    <p>As she prayed and wept, my father called out, “Will you stop! Haven’t you had enough of praying to the devil?”</p>
 
-    <p>Mum called all the more earnestly on the thrice-holy name of the Lord. From the cradle came a noise like a stick snapping, followed at once by a sharp cry of pain. With her eyes still closed in prayer, Mum began to thank the Lord. She was sure God had acted. She stood up and looked into the cradle. There was her child, as well as he had been before his illness. Overjoyed, she picked him up and carried him to Dad. “Look what a great miracle the Lord has done tonight!” For more than an hour my father was too astonished to speak. Glory to the name of our great God!</p>
+    <p>My mother called all the more earnestly on the thrice-holy name of the Lord. From the cradle came a noise like a stick snapping, followed at once by a sharp cry of pain. With her eyes still closed in prayer, she began to thank the Lord. She was sure God had acted. She stood up and looked into the cradle. There was her child, as well as he had been before his illness. Overjoyed, she picked him up and carried him to my father. “Look what a great miracle the Lord has done tonight!” For more than an hour my father was too astonished to speak. Glory to the name of our great God!</p>
 
     <p>Mum wrapped Gino in a blanket and went from door to door, calling, “Open up! Come and see what the Lord has done!” Before opening their doors, people said, “Poor Maria! She’s quite lost her mind since her boy fell ill.”</p>
 

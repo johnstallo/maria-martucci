@@ -32,7 +32,7 @@ const Index = () => (
         <ChapterPreview title="4. The Hen" chapterRef="4" />
         <ChapterPreview title="5. Gino’s Healing" chapterRef="5" />
         <ChapterPreview title="6. The Church in Massafra" chapterRef="6" />
-        <ChapterPreview title="7. My Father’s Illness" chapterRef="7" />
+        <ChapterPreview title="7. Dad’s Illness" chapterRef="7" />
         <ChapterPreview title="8. The Tobacco" chapterRef="8" />
         <ChapterPreview title="9. Tuberculosis" chapterRef="9" />
         <ChapterPreview title="10. Nephritis" chapterRef="10" />
