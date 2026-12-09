@@ -3,7 +3,7 @@ const BibleQuote = (props) => (
     {props.children}
     <style jsx>{`
       span {
-        color: #d64161;
+        color: #000;
         font-style: italic;
       }
     `}</style>
