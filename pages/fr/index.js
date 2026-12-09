@@ -36,7 +36,7 @@ const Index = () => (
         <ChapterPreview title="9. La Tuberculose" chapterRef="fr/9" />
         <ChapterPreview title="10. La Néphrite" chapterRef="fr/10" />
         <ChapterPreview title="11. L'Accident à la Main" chapterRef="fr/11" />
-        <ChapterPreview title="12. L'Ulcer" chapterRef="fr/12" />
+        <ChapterPreview title="12. L’ulcère" chapterRef="fr/12" />
         <ChapterPreview title="13. La Conversion d'une Voisine" chapterRef="fr/13" />
         <ChapterPreview title="14. Conclusion" chapterRef="fr/14" />
         <ChapterPreview title="15. Note de l'Auteur" chapterRef="fr/15" />

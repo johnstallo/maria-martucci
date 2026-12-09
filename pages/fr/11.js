@@ -5,7 +5,7 @@ export default () => (
     pageTitle="Maria Martucci - L’Accident à la Main"
     chapterTitle="11. L’Accident à la Main"
     next="/fr/12"
-    nextTitle="L’Ulcer"
+    nextTitle="L’ulcère"
     locale="fr">
 
     <p>Un jour, ma mère est tombée dans les escaliers et s'est blessée à la main et au bras. Mon père lui a dit d'aller à l'hôpital pour faire une radiographie afin de vérifier s'il y avait une fracture. Comme d'habitude, par crainte qu'on lui administre des médicaments, ma mère a refusé d'y aller. Le bras et la main se sont évidemment gonflés et sont devenus noirs. Elle a tout bandé et, ne pouvant pas laisser son bras pendre car cela lui faisait mal, elle a noué un foulard autour de son cou pour le maintenir plié.</p>
