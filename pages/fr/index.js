@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import SearchMetadata from '../../components/SearchMetadata'
 import Hero from '../../components/Hero'
 import Layout from '../../components/MyLayout'
 import ContentLayout from '../../components/ContentLayout'
@@ -10,21 +11,22 @@ import Page from '../../components/Page'
 const Index = () => (
   <Page>
     <Head>
-      <title>Maria Martucci</title>
       <meta name="viewport" content="initial-scale=1.0, width=device-width" />
       <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossOrigin="anonymous"></link>
       <link href="https://fonts.googleapis.com/css?family=Merriweather|Merriweather+Sans|La+Belle+Aurore" rel="stylesheet"></link>
 
-      <meta name="description" content="Une histoire d'amour et de confiance en Dieu" />
-      <meta property="og:title" content="Maria Martucci" />
-      <meta property="og:description" content="Une histoire d'amour et de confiance en Dieu" />
-      <meta property="og:image" content="/static/android-chrome-512x512.png" />
     </Head>
+    <SearchMetadata
+      title="Maria Martucci | Un récit de foi à Mottola et à Massafra"
+      description="Maria Annunziata Stallo raconte la vie de sa mère, Maria Martucci, et le cheminement de foi de sa famille à Mottola et à Massafra, dans le sud de l’Italie."
+    />
 
 
     <Hero subtitle="Une histoire d'amour et de confiance en Dieu" author="par Maria Annunziata Stallo" />
     <Layout>
       <ContentLayout>
+        <p>Maria Annunziata Stallo raconte la vie de sa mère, Maria Martucci, et le cheminement de foi de sa famille à Mottola et à Massafra, dans le sud de l’Italie.</p>
+        <p><a href="/fr/1">Lire l’introduction</a> · <a href="/fr/6">Les débuts de l’Église évangélique à Massafra</a></p>
         <ChapterPreview title="1. Introduction" chapterRef="fr/1" />
         <ChapterPreview title="2. La Conversion de Ma Mère" chapterRef="fr/2" />
         <ChapterPreview title="3. L'Épreuve Dure" chapterRef="fr/3" />

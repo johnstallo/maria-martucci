@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import SearchMetadata from '../../components/SearchMetadata'
 import Hero from '../../components/Hero'
 import Layout from '../../components/MyLayout'
 import ContentLayout from '../../components/ContentLayout'
@@ -10,21 +11,22 @@ import Page from '../../components/Page'
 const Index = () => (
   <Page>
     <Head>
-      <title>Maria Martucci</title>
       <meta name="viewport" content="initial-scale=1.0, width=device-width" />
       <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossOrigin="anonymous"></link>
       <link href="https://fonts.googleapis.com/css?family=Merriweather|Merriweather+Sans|La+Belle+Aurore" rel="stylesheet"></link>
 
-      <meta name="description" content="Una storia di amore e fiducia in Dio" />
-      <meta property="og:title" content="Maria Martucci" />
-      <meta property="og:description" content="Una storia di amore e fiducia in Dio" />
-      <meta property="og:image" content="/static/android-chrome-512x512.png" />
     </Head>
+    <SearchMetadata
+      title="Maria Martucci | Una storia di fede a Mottola e Massafra"
+      description="Maria Annunziata Stallo racconta la vita di sua madre, Maria Martucci, e il cammino di fede della sua famiglia tra Mottola e Massafra."
+    />
 
 
     <Hero subtitle="Una storia di amore e fiducia in Dio" author="di Maria Annunziata Stallo" />
     <Layout>
       <ContentLayout>
+        <p>Maria Annunziata Stallo racconta la vita di sua madre, Maria Martucci, e il cammino di fede della sua famiglia tra Mottola e Massafra.</p>
+        <p><a href="/it/1">Leggi l’introduzione</a> · <a href="/it/6">Le origini della chiesa evangelica di Massafra</a></p>
         <ChapterPreview title="1. Introduzione" chapterRef="it/1" />
         <ChapterPreview title="2. La Conversione di Mia Madre" chapterRef="it/2" />
         <ChapterPreview title="3. La Dura Prova" chapterRef="it/3" />

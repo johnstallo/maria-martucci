@@ -1,12 +1,19 @@
 import React from 'react'
 import Document, { Html, Head, Main, NextScript } from 'next/document'
 
+import { getPageEdition } from '../lib/site'
 import { GA_TRACKING_ID } from '../lib/gtag'
 
 export default class extends Document {
+  static async getInitialProps(context) {
+    const initialProps = await Document.getInitialProps(context)
+    const { edition } = getPageEdition(context.pathname)
+    return { ...initialProps, language: edition.language }
+  }
+
   render() {
     return (
-      <Html>
+      <Html lang={this.props.language}>
         <Head>
           {/* Global Site Tag (gtag.js) - Google Analytics */}
           <script

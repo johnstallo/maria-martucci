@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import SearchMetadata from '../../components/SearchMetadata'
 import Hero from '../../components/Hero'
 import Layout from '../../components/MyLayout'
 import ContentLayout from '../../components/ContentLayout'
@@ -10,21 +11,22 @@ import Page from '../../components/Page'
 const Index = () => (
   <Page>
     <Head>
-      <title>María Martucci</title>
       <meta name="viewport" content="initial-scale=1.0, width=device-width" />
       <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossOrigin="anonymous"></link>
       <link href="https://fonts.googleapis.com/css?family=Merriweather|Merriweather+Sans|La+Belle+Aurore" rel="stylesheet"></link>
 
-      <meta name="description" content="Una historia de amor y confianza en Dios" />
-      <meta property="og:title" content="María Martucci" />
-      <meta property="og:description" content="Una historia de amor y confianza en Dios" />
-      <meta property="og:image" content="/static/android-chrome-512x512.png" />
     </Head>
+    <SearchMetadata
+      title="María Martucci | Una historia de fe en Mottola y Massafra"
+      description="Maria Annunziata Stallo cuenta la vida de su madre, María Martucci, y la historia de fe de su familia en Mottola y Massafra, en el sur de Italia."
+    />
 
 
     <Hero subtitle="Una historia de amor y confianza en Dios" author="por María Anunciata Stallo" />
     <Layout>
       <ContentLayout>
+        <p>Maria Annunziata Stallo cuenta la vida de su madre, María Martucci, y la historia de fe de su familia en Mottola y Massafra, en el sur de Italia.</p>
+        <p><a href="/es/1">Lee la introducción</a> · <a href="/es/6">Los orígenes de la iglesia evangélica de Massafra</a></p>
         <ChapterPreview title="1. Introducción" chapterRef="es/1" />
         <ChapterPreview title="2. La Conversión de Mi Madre" chapterRef="es/2" />
         <ChapterPreview title="3. La Dura Prueba" chapterRef="es/3" />
