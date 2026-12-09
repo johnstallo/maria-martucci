@@ -3,8 +3,8 @@ import BibleQuote from '../../components/BibleQuote'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - L'Ulcer"
-    chapterTitle="12. L'Ulcer"
+    pageTitle="Maria Martucci - L’ulcère"
+    chapterTitle="12. L’ulcère"
     next="/fr/13"
     nextTitle="La Conversion d'une Voisine"
     locale="fr">
