@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import SearchMetadata from '../components/SearchMetadata'
 import Hero from '../components/Hero'
 import Layout from '../components/MyLayout'
 import ContentLayout from '../components/ContentLayout'
@@ -10,16 +11,15 @@ import Page from '../components/Page'
 const Index = () => (
   <Page>
     <Head>
-      <title>Maria Martucci</title>
       <meta name="viewport" content="initial-scale=1.0, width=device-width" />
       <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossOrigin="anonymous"></link>
       <link href="https://fonts.googleapis.com/css?family=Merriweather|Merriweather+Sans|La+Belle+Aurore" rel="stylesheet"></link>
 
-      <meta name="description" content="A story of love and trust in God" />
-      <meta property="og:title" content="Maria Martucci" />
-      <meta property="og:description" content="A story of love and trust in God" />
-      <meta property="og:image" content="/static/android-chrome-512x512.png" />
     </Head>
+    <SearchMetadata
+      title="Maria Martucci | A Christian Memoir from Southern Italy"
+      description="Maria Annunziata Stallo tells the story of her mother, Maria Martucci, and her family’s Christian faith in Mottola and Massafra, in southern Italy."
+    />
 
 
     <Hero subtitle="A story of love and trust in God" author="by Maria Annunziata Stallo" />

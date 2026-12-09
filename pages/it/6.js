@@ -4,7 +4,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Chiesa di Massafra"
+    pageTitle="Le origini della chiesa evangelica di Massafra | Maria Martucci"
+    description="Maria Annunziata Stallo ricorda le riunioni di culto in casa dei suoi genitori e la nascita della comunità evangelica di Massafra."
     chapterTitle="6. La Chiesa di Massafra"
     next="/it/7"
     nextTitle="La Malattia di Papà"

@@ -4,7 +4,8 @@ import Photo from '../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - The Church in Massafra"
+    pageTitle="The Early Evangelical Church in Massafra | Maria Martucci"
+    description="Maria Annunziata Stallo recalls how believers gathered in her family’s home and how the evangelical church in Massafra grew."
     chapterTitle="6. The Church in Massafra"
     next="/7"
     nextTitle="Dad’s Illness">

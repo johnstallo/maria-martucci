@@ -1,3 +1,5 @@
+import EditionLinks from './EditionLinks'
+
 const languageSelector = {
   marginTop: 30,
   marginBottom: 0,
@@ -14,9 +16,7 @@ const Hero = (props) => (
   <div className="container-fluid">
     <h1>Maria Martucci</h1>
     <h4>{props.subtitle}<br />{props.author}</h4>
-    <p style={languageSelector}>
-      <a style={languageSelectorLink} href="/">English</a> | <a style={languageSelectorLink} href="/it">Italiano</a> | <a style={languageSelectorLink} href="/es">Español</a> | <a style={languageSelectorLink} href="/fr">Français</a> | <a style={languageSelectorLink} href="/zh">中文</a>
-    </p>
+    <EditionLinks style={languageSelector} linkStyle={languageSelectorLink} />
     <style jsx>{`
       div {
         text-align: right;

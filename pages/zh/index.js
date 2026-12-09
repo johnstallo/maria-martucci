@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import SearchMetadata from '../../components/SearchMetadata'
 import Hero from '../../components/Hero'
 import Layout from '../../components/MyLayout'
 import ContentLayout from '../../components/ContentLayout'
@@ -10,16 +11,15 @@ import Page from '../../components/Page'
 const Index = () => (
   <Page>
     <Head>
-      <title>玛利亚·马图奇</title>
       <meta name="viewport" content="initial-scale=1.0, width=device-width" />
       <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossOrigin="anonymous"></link>
       <link href="https://fonts.googleapis.com/css?family=Merriweather|Merriweather+Sans|La+Belle+Aurore" rel="stylesheet"></link>
 
-      <meta name="description" content="一个关于爱与信仰上帝的故事" />
-      <meta property="og:title" content="玛利亚·马图奇" />
-      <meta property="og:description" content="一个关于爱与信仰上帝的故事" />
-      <meta property="og:image" content="/static/android-chrome-512x512.png" />
     </Head>
+    <SearchMetadata
+      title="玛利亚·马图奇｜意大利南部的基督信仰回忆录"
+      description="玛利亚·安努齐亚塔·斯塔罗讲述母亲玛利亚·马图奇的一生，以及一家人在意大利南部莫托拉和马萨夫拉的基督信仰历程。"
+    />
 
 
     <Hero subtitle="一个关于爱与信仰上帝的故事" author="作者：玛利亚·安努齐亚塔·斯塔罗" />
