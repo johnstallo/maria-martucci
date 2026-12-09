@@ -8,7 +8,7 @@ const Footer = (props) => (
     <div className="text-right" style={layoutStyle}>
         <br/>
         <Link href={props.next}>
-          <a>{props.nextTitle} &raquo;</a>
+          {props.nextTitle} &raquo;
         </Link>
         <style jsx>{`
           a {

@@ -8,7 +8,7 @@ const Start = (props) => (
     <div className="text-left" style={layoutStyle}>
         <br/>
         <Link href={props.buttonUrl}>
-          <a>{props.buttonText} &raquo;</a>
+          {props.buttonText} &raquo;
         </Link>
         <style jsx>{`
           a {

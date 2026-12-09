@@ -1,23 +1,14 @@
 import React, { Component } from 'react'
 import Link from 'next/link'
 
-function MyLink (props) {
-  const url = props.locale ? "/" + props.locale : "/";
-  return (
-    <Link href={url}>
-      {props.children}
-    </Link>
-  );
-}
-
 export default class Header extends React.Component {
 
   render() {
     return (
       <div>
-        <MyLink locale={this.props.locale}>
-          <a>Maria Martucci</a>
-        </MyLink>
+        <Link href={this.props.locale ? `/${this.props.locale}` : '/'}>
+          Maria Martucci
+        </Link>
         <style jsx>{`
           div {
             padding-left: 20px;
