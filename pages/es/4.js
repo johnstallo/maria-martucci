@@ -1,4 +1,5 @@
 import ChapterLayout from '../../components/ChapterLayout'
+import EditorialNote from '../../components/EditorialNote'
 
 export default () => (
   <ChapterLayout
@@ -22,7 +23,9 @@ export default () => (
     <p>Mi madre, en ese momento, dijo: “Cosimo, ¿cómo quieres que los prepare? ¿Fritos o asados?” “Como quieras tú, no me importa,” respondió. Tomó una botella vacía y fue a buscar vino.</p>
     <p>Mi madre, con la paciencia y la fuerza que le daba el Señor, dijo para sí misma: “Los prepararé mitad fritos y mitad asados, para evitar cualquier discusión.” Encendió el fuego (porque en esos tiempos aún no había hornos en casa), preparó la carne y mientras tanto llegó mi padre, que dijo: “Despierta a los niños: tienen que comer con nosotros.” Así que comimos todos en tranquilidad, y no hubo ninguna pelea.</p>
     <p>Pasados algunos días, mi padre confesó a mamá: “Tienes un punto más que el diablo, porque cuando traje los higaditos crudos la otra noche, tú, en lugar de estar enojada por lo que había pasado en el almuerzo, los preparaste de todos modos. Yo, en cambio, esperaba que no los cocinaras y estaba listo para darte una paliza. Como siempre, te comportaste bien.” En ese momento, mamá dijo: “No fui yo quien se comportó bien, sino gracias a ese Jesús en quien creo y a quien tú maltratas.”</p>
-    <p><i>[Nota: María actuó en conciencia delante de Dios, negándose a comer la carne de la gallina que había muerto sin ser desangrada. Fue sincera cuando dijo que no quería comer la gallina que había criado, pero al mismo tiempo sabía que comer un animal muerto de esa manera ofendía al Señor y Sus leyes. La Biblia, de hecho, indica claramente la prohibición divina de beber o comer la sangre de los animales. (Levítico 17:14; Hechos 15:29)]</i></p>
+    <EditorialNote label="Nota editorial">
+      <p>María actuó en conciencia delante de Dios, negándose a comer la carne de la gallina que había muerto sin ser desangrada. Fue sincera cuando dijo que no quería comer la gallina que había criado, pero al mismo tiempo sabía que comer un animal muerto de esa manera ofendía al Señor y Sus leyes. La Biblia, de hecho, indica claramente la prohibición divina de beber o comer la sangre de los animales. (Levítico 17:14; Hechos 15:29)</p>
+    </EditorialNote>
 
   </ChapterLayout>
 )

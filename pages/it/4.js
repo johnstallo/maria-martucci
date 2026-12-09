@@ -1,4 +1,5 @@
 import ChapterLayout from '../../components/ChapterLayout'
+import EditorialNote from '../../components/EditorialNote'
 
 export default () => (
   <ChapterLayout
@@ -22,7 +23,9 @@ export default () => (
     <p>Mia madre, a quel punto, disse: “Cosimo, come vuoi che li prepari? Fritti o arrosto?” “Come vuoi tu, non mi importa,” rispose. Prese una bottiglia vuota e andò a prendere del vino.</p>
     <p>Mia madre, con la pazienza e la forza che le dava il Signore, disse fra sé e sé: “Li preparerò metà fritti e metà arrosto, per evitare ogni discussione.” Accese il fuoco (perché non c'erano ancora forni in casa a quei tempi), preparò la carne e nel frattempo arrivò mio padre, che disse: “Sveglia i bambini: devono mangiare insieme a noi.” Così mangiammo tutti in tranquillità, e non ci fu nessuna lite.</p>
     <p>Trascorsi alcuni giorni, mio padre confessò alla mamma: “Tu hai un punto in più del diavolo, perché quando ho portato i fegatini crudi l’altra sera, tu, anziché essere arrabbiata per quello che era successo a pranzo, li hai preparati lo stesso. Io, invece, mi aspettavo che tu non li cucinassi e mi ero preparato a darti una scaricata di botte! Come sempre, invece, tu ti sei comportata bene.” A quel punto la mamma disse: “Non sono stata io a comportarmi bene, ma è stato grazie a quel Gesù in cui io credo e che, invece, tu maltratti!”</p>
-    <p><i>[Nota: Maria agì in coscienza davanti a Dio, rifiutandosi di mangiare la carne della gallina che era morta senza essere stata sgozzata. Era sincera quando disse di non voler mangiare la gallina che aveva allevato, ma nello stesso tempo sapeva che mangiare un animale morto in quel modo offendeva il Signore e le Sue leggi. La Bibbia, infatti, riporta chiaramente il divieto divino di bere o mangiare il sangue degli animali. (Levitico 17:14; Atti 15:29)]</i></p>
+    <EditorialNote label="Nota editoriale">
+      <p>Maria agì in coscienza davanti a Dio, rifiutandosi di mangiare la carne della gallina che era morta senza essere stata sgozzata. Era sincera quando disse di non voler mangiare la gallina che aveva allevato, ma nello stesso tempo sapeva che mangiare un animale morto in quel modo offendeva il Signore e le Sue leggi. La Bibbia, infatti, riporta chiaramente il divieto divino di bere o mangiare il sangue degli animali. (Levitico 17:14; Atti 15:29)</p>
+    </EditorialNote>
 
   </ChapterLayout>
 )

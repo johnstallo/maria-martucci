@@ -1,4 +1,5 @@
 import ChapterLayout from '../components/ChapterLayout'
+import EditorialNote from '../components/EditorialNote'
 import BibleQuote from '../components/BibleQuote'
 
 export default () => (
@@ -22,18 +23,16 @@ export default () => (
 
     <p>My mother and Aunt Nardina, Dad’s sister, went with the head to see Don Antonio. Remember that neither my mother nor my aunt could read. The head went in first. “Good morning, Don Antonio!” My mother and my aunt followed. “Peace be with you, Don Antonio. God tells us to greet a household with peace when we enter. If its people are children of peace, our peace rests on them. Otherwise it returns to us, and we must shake even the dust from our shoes, for even the dust is unworthy of the peace we bring” (see Matthew 10:12–15).</p>
 
-    <aside className="editorial-note" aria-label="Editorial note">
-      <strong>Editorial note</strong>
+    <EditorialNote label="Editorial note">
       <p>Scripture tells us to proclaim salvation in Christ wherever we go. Shaking the dust from one’s feet bears witness to the gravity of refusing God’s gift. One day those who refuse will stand before him, unable to explain why they would not welcome his disciples or, above all, receive Christ into their hearts. See Luke 9:5 and 10:3–11.</p>
-    </aside>
+    </EditorialNote>
 
     <p>The priest acknowledged that what my mother had said was in Scripture. “Very good, very good. But as I’ve already told the head, you must go to confession and take Communion on Sunday. Then you may start work on Monday.” She had told him that she and her sister-in-law couldn’t read. Now she answered firmly, “Don Antonio, you have the Bible. Don’t you know what it says? Cursed is the one who confesses to man, and blessed is the one who confesses to God, for that person will find mercy” (see Jeremiah 17:5–7).</p>
 
-    <aside className="editorial-note" aria-label="Editorial note">
-      <strong>Editorial note</strong>
+    <EditorialNote label="Editorial note">
       <p>The verses Maria had in mind refer specifically to placing one’s trust in other people instead of in God. Other passages speak more directly about confession and trusting in Christ alone for forgiveness. Hebrews 4:16 tells us that through Christ’s sacrifice we can approach God himself with confidence. Hebrews 4:14–15 and 10:21 speak of Jesus as our one great High Priest. 1 John 1:9 tells us that when we confess our sins, he alone is faithful and just to forgive us and cleanse us from all unrighteousness.</p>
       <p>When James 5:16 tells us to confess our sins to one another, it does not refer to human priests but simply means that if we have offended or harmed our neighbour, it is right and necessary to ask that person’s forgiveness. The verse goes on to encourage believers to pray for one another. It says nothing about the remission of sins.</p>
-    </aside>
+    </EditorialNote>
 
     <p>The women cited several more passages. “You’re lying!” the priest said. “You say neither of you can read. How do you know so many verses?” Mum answered, “Don Antonio, you’re a priest. Don’t you know the Bible says, <BibleQuote>‘And when they bring you to trial and deliver you over, do not be anxious beforehand what you are to say, but say whatever is given you in that hour, for it is not you who speak, but the Holy Spirit.’</BibleQuote>?” (Mark 13:11, see also Matthew 10:19.) Feeling he had lost the argument, the priest angrily sent them away.</p>
 
@@ -51,10 +50,9 @@ export default () => (
 
     <p>The next day they visited a dear sister in Taranto, Sister D’Amico, and told her all that had happened. My mother described what she’d seen in prayer and admitted she didn’t know what the Lord meant by it. “The Lord is sending you to Brother Giancaspero!” said Sister D’Amico. “How can I go to Triggiano? I haven’t even got the fare!” “Don’t worry about that. I must give you the money, and you must go.”</p>
 
-    <aside className="editorial-note" aria-label="Editorial note">
-      <strong>Editorial note</strong>
+    <EditorialNote label="Editorial note">
       <p>Anyone brought up around Taranto will recognise that way of speaking. When Sister D’Amico said “I must”, she meant that God had laid it on her heart to pay the fare. Maria, for her part, must obey the Lord and go where he sent her, without worrying about the rest.</p>
-    </aside>
+    </EditorialNote>
 
     <p>My mother went to Triggiano the next day. Brother Giancaspero’s wife gave her a warm welcome and explained that he was away for a few days. “There’s a service tonight. Come with us. Everyone will be glad to see you.”</p>
 
@@ -75,15 +73,5 @@ export default () => (
     <p>“Didn’t I tell you the Lord I serve and trust would give me what I needed, and I’d pay you back to the last centesimo? He’s done it, and I’ve come to settle my debt.” Once again she spoke to her about Jesus and the love he shows those who love him, fear him and confess their sins to him alone.</p>
 
     <p>Still astonished, Scalina said, “Maria, if you ever need anything again, come and see me. Don’t worry. I understand now that your God is great.” Mum answered, “You’d love my God too, Scalina, if one day you came to know him for yourself and put your trust in him in spirit and in truth.”</p>
-    <style jsx>{`
-      .editorial-note {
-        border-left: 3px solid currentColor;
-        margin: 1.5em 0;
-        padding-left: 1em;
-      }
-      .editorial-note p {
-        margin: 0.5em 0 0;
-      }
-    `}</style>
   </ChapterLayout>
 )
