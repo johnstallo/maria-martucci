@@ -12,8 +12,6 @@ npm install -g now
 ## Develop
 ```bash
 npm install
-# Force Node.js to use the legacy OpenSSL provider
-export NODE_OPTIONS=--openssl-legacy-provider
 npm run dev
 ```
 

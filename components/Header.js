@@ -1,13 +1,10 @@
-import React, { Component } from 'react'
+import React from 'react'
 import Link from 'next/link'
 
-function MyLink (props) {
-  const url = props.locale ? "/" + props.locale : "/";
-  return (
-    <Link href={url}>
-      {props.children}
-    </Link>
-  );
+const titleStyle = {
+  fontFamily: "'La Belle Aurore', sans-serif",
+  color: 'black',
+  fontSize: 26,
 }
 
 export default class Header extends React.Component {
@@ -15,25 +12,15 @@ export default class Header extends React.Component {
   render() {
     return (
       <div>
-        <MyLink locale={this.props.locale}>
-          <a>Maria Martucci</a>
-        </MyLink>
+        <Link href={this.props.locale ? `/${this.props.locale}` : '/'} style={titleStyle}>
+          Maria Martucci
+        </Link>
         <style jsx>{`
           div {
             padding-left: 20px;
             padding-top: 10px;
             padding-bottom: 10px;
             background-color: #feb236;
-          }
-          span {
-            font-family: 'La Belle Aurore', sans-serif;
-            color: black;
-            font-size: 26px;
-          }
-          a {
-            font-family: 'La Belle Aurore', sans-serif;
-            color: black;
-            font-size: 26px;
           }
           @media (min-width: 768px) {
             div {
@@ -45,5 +32,3 @@ export default class Header extends React.Component {
     )
   }
 }
-
-// export default Header

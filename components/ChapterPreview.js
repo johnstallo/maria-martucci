@@ -25,8 +25,8 @@ const previewText = {
 
 const ChapterPreview = (props) => (
   <div style={previewContainerStyle}>
-    <Link href={props.chapterRef}>
-      <a style={previewTitle}>{props.title}</a>
+    <Link href={props.chapterRef} style={previewTitle}>
+      {props.title}
     </Link>
   </div>
 )

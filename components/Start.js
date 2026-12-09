@@ -4,22 +4,19 @@ const layoutStyle = {
   marginTop: 10, paddingRight: 20
 }
 
+const linkStyle = {
+  backgroundColor: '#feb236',
+  padding: 8,
+  color: 'black',
+  fontFamily: "'Merriweather Sans', sans-serif",
+}
+
 const Start = (props) => (
     <div className="text-left" style={layoutStyle}>
         <br/>
-        <Link href={props.buttonUrl}>
-          <a>{props.buttonText} &raquo;</a>
+        <Link href={props.buttonUrl} style={linkStyle}>
+          {props.buttonText} &raquo;
         </Link>
-        <style jsx>{`
-          a {
-            background-color: #feb236;
-            padding: 8px;
-            color: black;
-            // font-size: larger;
-            font-family: 'Merriweather Sans', sans-serif;
-            // box-shadow: 3px 3px #ddd;
-          }
-        `}</style>
     </div>
 )
 
