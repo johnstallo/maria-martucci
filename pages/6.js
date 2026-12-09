@@ -4,34 +4,51 @@ import Photo from '../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - The Church of Massafra"
-    chapterTitle="6. The Church of Massafra"
+    pageTitle="Maria Martucci - The Church in Massafra"
+    chapterTitle="6. The Church in Massafra"
     next="/7"
-    nextTitle="Papa’s Illness">
+    nextTitle="My Father’s Illness">
 
-    <p>And so, in 1947, after Gino’s healing, my father converted to the Gospel.</p>
-    <p>As I have mentioned before, my mother would always take the opportunity to listen to the preaching of the Word of God at the Baptist church in Mottola whenever she visited her family. At that time, there wasn’t an established evangelical community in Massafra, so my mother asked the Baptist pastor to visit the believers in Massafra to share the message of the Word of God. My father, now a believer, no longer forbade my mother from attending these services; in fact, he was eager to attend the church in Mottola with her, to pray and listen to the preaching of the Gospel. The Baptist pastor would occasionally visit our home for meetings where he would speak to us about the Lord. During this period, brother Michele Andrisani from Matera, and brother Raffaele Pignone from Bari, also began visiting us occasionally. They offered to lead the services in our home.</p>
-    <p>In 1947, another daughter was born to my parents, a much-anticipated event for me. She was named Antonia Rosa, and she was the first child in our family not to be baptized as an infant according to Roman Catholic tradition.</p>
-    <p>Our house was a single room, about 16 feet by 16 feet, where our family lived. There was also a small courtyard where my father managed to build a small kitchen covered by a canopy, and in the remaining space, he dug a baptismal pool in the ground. Despite being a very small and crowded living space, we held church services there. During the baptismal services in the courtyard, many curious neighbors and passers-by would peer over the low wall; some even sat on the wall and watched the entire service. Among these was Vito Ramunno and his wife Maria, who both converted to the Gospel. Brother Vito, a carpenter, built about twenty simple wooden benches without backs, which we used during the services. After the meetings, the same room was divided into four sections using curtains. The benches were arranged in one quarter of the room, side by side, to form a large bed where we placed mattresses for three of my brothers to sleep. In another quarter of the room was the bed where my parents slept; in the third quarter were foldable camp beds for the younger children; and the final quarter was used as a dining area. Despite its small size, this house was greatly blessed by the Lord. Many souls came to know Christ there and were baptized in the pool my father had built.</p>
-    <p>Not only did we hold services in that room, but we also hosted brothers who traveled from other parts of Italy and from America. When these brothers couldn’t come to preach, my father would step in to lead our worship services. Even though he wasn’t very proficient at reading, he was led by the Holy Spirit, and souls were blessed because the Lord was with us, supporting our simple faith in every way. This continued for several years.</p>
-    <p>In 1949 and 1950, more brothers began visiting our home regularly, including brother Francesco Giancaspero from Triggiano, in the province of Bari.</p>
-    <p>I particularly remember one incident: A group of young Catholics, who had heard about the meetings at our house, one day pretended they wanted to listen to the preaching of God’s Word. In reality, they intended to mock us evangelicals and had brought stones to throw at us. However, when the pastor began to read from the Bible, specifically Isaiah 40:3, <BibleQuote>“A voice cries: ‘In the wilderness prepare the way of the Lord; make straight in the desert a highway for our God.’”</BibleQuote>, one of the young men, named Salvatore Convertino (a catechist), recognized that what was being read was indeed from the Bible and stopped the others from throwing the stones.</p>
-    <p>After the meeting, a debate arose between the young Catholics and the believers, during which Salvatore accused my mother of being inconsistent regarding idols and statues, since on the dresser behind the makeshift pulpit (actually just a table) was a rag doll I played with—I was about nine years old. The discussion continued until the young Catholics, unable to respond to the believers' arguments, decided to organize a meeting with priests they trusted for religious matters. After everyone left, my mother, wanting to avoid any misunderstandings, threw away my doll, and I promised myself that if I ever had the chance, I would throw a rock at that young man’s head!</p>
-    <p>One Sunday morning, they returned with Father Isidoro and several monks and priests from various associations, arriving just as our service was beginning. Brother Santoro (the first pastor of the church in Massafra) agreed to speak with them, but only after our service had concluded. They accepted and attended the entire service. After the service, the debate began, and Salvatore stood on a bench to better follow the discussion as a large crowd had gathered. In his heart, he prayed his first spontaneous prayer: “Lord, if the truth is on our side, guide Father Isidoro in what he says; if not, guide the words of this evangelical pastor, because I want to serve You.” God began to speak to his heart, and after this experience, he started reading the Bible. Some time later, he went off to the military and converted to the Gospel.</p>
-    <p>In 1958, Salvatore became my husband.</p>
-    <Photo src="../static/young-catholics.jpg" caption="The young Catholic group, including my husband Salvatore, then a catechist (first row, third from the left)" />
-    
-    <p>In 1951, my parents were able to purchase a 150 square meter plot of land to build a new, larger house. My father decided to dedicate the largest room of the house to the work of God. In 1953, with the Lord’s help, everything was completed, and we held services there until 1957.</p>
-    <p>Later, the Lord provided the church in Massafra with its first dedicated church building, located on Via Paisiello. Brother Santoro, after consulting with the church council, highlighted the need to purchase land for a church building, as the Lord had saved many souls, and our home was no longer large enough to accommodate all the believers. Brothers Pierino, Ettore, and Antonio Ramunno offered to build the walls and faithfully fulfilled their commitment. Unfortunately, when their work was done, we lacked the funds to build the roof.</p>
-    <p>My parents were corresponding with some brothers in America, whom they had met and hosted previously. Salvatore Convertino, who was then my fiancé, wrote to them with my parents’ permission, explaining our need. Financial assistance soon arrived from America, allowing us to complete the building of the church, which opened its doors to anyone who wished to come and listen to the Word of the Lord.</p>
-    <p>I hold a special memory of that church building, not only for the great blessings the Lord bestowed upon us but also because my husband and I were the first couple to be married there. However, since religious marriages were not yet recognized by the State, we were married at the City Hall the day before, and the next day, brother Sergio Zucchi (pastor of the church on Via Emilia in Taranto) came to celebrate our union before God.</p>
-    <Photo src="../static/sunday-school.jpg" caption="Our Sunday School group with brother Santoro, top right (circa 1950)" />
+    <p>In 1947, after Gino was healed, my father came to faith in the gospel.</p>
 
-    <p>God’s work has continued to this day, and by His grace, it has been necessary to change church locations several times, as the Lord has saved many souls.</p>
-    <p>In 1954, the last of my siblings, Elia, was born. Like all my other siblings, he gave his heart to the Lord and committed himself to active Christian service.</p>
-    <p>My mother would rejoice and give glory to God as she saw Donato, Antonio, and Elia preaching the Holy Word of God throughout Italy and abroad.</p>  
-    <p>Everything was done for the glory of God.</p>
-    <Photo src="../static/mom-siblings-spouses.jpg" caption="Me, my siblings and our spouses, in front of the current church in Massafra, on Via Brindisi (1996)" />
+    <p>As I’ve said, whenever Mum visited her family in Mottola, she went to the Baptist church to hear the Word of God preached. Massafra still had no established evangelical congregation, so she asked the Baptist pastor to come and preach to the believers there. Since his conversion, Dad could hardly wait to go to worship in Mottola himself, to pray and hear the gospel alongside his wife. The pastor began coming to our house from time to time. Brother Michele Andrisani from Matera and Brother Raffaele Pignone from Bari also offered to come and lead services.</p>
 
+    <p>In 1947 my parents had another daughter, the little sister I’d waited so long for. They called her Antonia Rosa. She was the first of us children who wasn’t baptised as a baby in the Catholic tradition.</p>
+
+    <p>Our whole family lived in one room, five metres by five. Outside was a little courtyard. Dad roofed over part of it to make a kitchen and dug a baptismal pool in the ground beside it. Small and crowded as our home was, that was where we worshipped. When we held baptisms, neighbours and passers-by peered over the low courtyard wall. Some sat on it for the whole service. Among those who came to faith were Vito Ramunno and his wife Maria. Brother Vito was a carpenter. He made us about twenty plain wooden benches without backs.</p>
+
+    <p>After each service we drew curtains across the room to divide it into quarters. In one corner we pushed benches together and laid mattresses on top to make a bed for three of my brothers. My parents’ bed stood in the second corner. The little ones slept on folding cots in the third, and the fourth was our dining room. How the Lord blessed that little house! Many came to faith there and were baptised in the pool Dad had dug.</p>
+
+    <p>We even found room for believers visiting from other parts of Italy and from America. When no preacher could come, Dad took the service himself. Reading wasn’t easy for him, but the Holy Spirit guided him and people were blessed. The Lord was with us and sustained our simple faith in every way. We carried on like this for several years.</p>
+
+    <p>In 1949 and 1950 the visits became more regular, and Brother Francesco Giancaspero began coming from Triggiano, in the province of Bari.</p>
+
+    <p>One visit in particular stays with me. A group of young Catholics had heard about our meetings. They came pretending to listen, with pebbles already in their hands, ready to throw. The pastor began reading Isaiah 40:3: <BibleQuote>“A voice cries: ‘In the wilderness prepare the way of the Lord; make straight in the desert a highway for our God.’”</BibleQuote> One of the young men, Salvatore Convertino, taught the Catholic catechism. He recognised the passage as Scripture and stopped the others from throwing their stones.</p>
+
+    <p>Afterwards the young men stayed to argue. Salvatore challenged Mum about idols and statues. On the chest of drawers behind our pulpit, which was really just a table, sat a rag doll. It was mine. I was about nine.</p>
+
+    <p>When the young men ran out of answers, they decided to bring the priests they trusted to settle religious questions. Once everyone had gone, Mum threw my doll away to avoid any further misunderstanding. I promised myself that if I ever got the chance, I’d throw a stone at that young man’s head.</p>
+
+    <p>One Sunday morning they came back with Father Isidoro and several monks and priests from different associations. The service was just beginning. Brother Santoro, the first pastor of the church in Massafra, agreed to speak with them afterwards, and they stayed for the whole meeting. By the time the discussion began, such a crowd had gathered that Salvatore stood on a bench to follow it. In his heart he prayed in his own words for the first time in his life. “Lord, if the truth is on our side, guide Father Isidoro in what he says. Otherwise, guide the words of this evangelical pastor, because it’s you I want to serve.” God began to speak to his heart. Salvatore started reading the Bible. Some time later he went away for military service and came to faith in the gospel.</p>
+
+    <p>In 1958 he became my husband.</p>
+
+    <Photo src="../static/young-catholics.jpg" caption="The Catholic youth group. My husband Salvatore, then a catechist, is third from the left in the front row." />
+
+    <p>In 1951 my parents were able to buy a plot of 150 square metres and build a bigger home. Dad set aside the largest room for the Lord’s work. With the Lord’s help the house was ready in 1953, and we held services there until 1957. After that, the Lord provided the church in Massafra with its first dedicated place of worship, on Via Paisiello.</p>
+
+    <p>So many more people had come to faith that our room could no longer hold them. Brother Santoro spoke to the church council about buying land. Pierino, Ettore and Antonio Ramunno offered to put up the walls, and they kept their word. But once the walls were up, there was no money left for the roof.</p>
+
+    <p>My parents had kept in touch with believers from America who had stayed with us. With my parents’ permission, Salvatore, then my fiancé, wrote to tell them what we needed. Gifts came from America to finish the work. At last the doors opened, and anyone who wished could come in and hear the Word of the Lord.</p>
+
+    <p>That building is dear to me for all the blessings the Lord gave us there, and because Salvatore and I were the first couple in the congregation to celebrate our wedding there. The state didn’t recognise our religious ceremony at the time, so we married at the town hall the day before. Then Brother Sergio Zucchi, pastor of the church on Via Emilia in Taranto, came to lead us in worship and celebrate our marriage before God.</p>
+
+    <Photo src="../static/sunday-school.jpg" caption="Our Sunday school group with Brother Santoro at the top right (c. 1950)" />
+
+    <p>The Lord’s work has continued to this day. By his grace so many people have turned to him that the church has had to move several more times.</p>
+
+    <p>The youngest of us, Elia, was born in 1954. Like the rest of us, he gave his heart to the Lord and took an active part in Christian service. What joy it gave Mum to see Donato, Antonio and Elia preaching God’s holy Word in Italy and abroad! She gave God the glory. Everything was done for his glory.</p>
+
+    <Photo src="../static/mom-siblings-spouses.jpg" caption="My siblings and me with our spouses outside the church on Via Brindisi in Massafra (1996)" />
   </ChapterLayout>
 )

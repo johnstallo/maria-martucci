@@ -2,20 +2,27 @@ import ChapterLayout from '../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - The Healing of Gino"
-    chapterTitle="5. The Healing of Gino"
+    pageTitle="Maria Martucci - Gino’s Healing"
+    chapterTitle="5. Gino’s Healing"
     next="/6"
-    nextTitle="The Church of Massafra">
+    nextTitle="The Church in Massafra">
 
-<p>Two years of suffering and persecution passed due to my brother’s illness. On the night of February 25th, a very cold night, my mother knelt by her bedside as she always did before going to bed. Overwhelmed with affliction and tired of the insults she faced because of Gino's illness—which even her own mother (my grandmother) attributed to her new faith in God—she prayed and told the Lord that if He did not answer her that night, she would argue with Him. She cried in prayer, pleading with God to show her grace by healing her child.</p>
-<p>After crying for a long time, she lay down, and while she was in a half-sleep, she heard a sweet and beautiful voice calling her, saying, “Maria, arise and invoke My Name, and I will grant you grace.”</p>
-<p>She obeyed and got up, even though it was very cold; her heart was filled with the warmth of the Holy Spirit. She knelt beside the child’s cradle and began to pray to the Lord with all her heart. She called out to God, saying, “Lord, You know my name, and I am certain it was You who called me and told me to invoke Your Name, and that You would grant me grace. I beg You, Lord! Act tonight, make Yourself known to those who do not know You! You are the True God, the Living God, the King of Kings, the Healer of Healers, do Your will, free me from this ordeal, Lord, I pray. Restore my son, make him as he was before, or take him with You!”</p>
-<p>As she prayed and cried, my father shouted, “Will you stop it! Haven’t you had enough of praying to the devil?”</p>
-<p>Instead of stopping, she invoked the Holy Name of the Lord with even greater intensity; and while she prayed, she heard a sound coming from the cradle: it was like the sound of a piece of wood breaking, immediately followed by a loud cry of pain from the child. My mother, with her eyes still closed in prayer, thanked the Lord. She was certain that God had acted. She then stood up and looked into the cradle, where she saw her child perfectly healthy, just as he was before his illness. With great joy, she picked him up, hurried to my father, and said, “Look at the great miracle the Lord has done tonight!” My father was so astonished that he couldn’t speak for over an hour. Glory to the name of our great God!</p>
-<p>My mother then wrapped the child in a blanket and went outside; she began knocking on the neighbors’ doors, shouting, “Open up! See the great miracle the Lord has done!” The neighbors, before opening, said to themselves, “Poor Maria, ever since her son got sick, she’s gone completely mad!”</p>
-<p>But, driven by curiosity, the neighbors opened their doors one by one, and they saw that indeed, the Jesus they had often mocked had performed a great miracle that night! Glory to God, for He is the True and Living God!</p>
-<p>That night, my mother made a vow to the Lord, saying, “From now on, whatever illness may afflict my body, You will be my Doctor and my medicine.”</p>
-<p>That day, God not only healed the child, but He also saved my father from the sickness of sin, as well as most of our extended family. The Lord also saved many of our neighbors, and by His grace, the conversion of souls did not stop there but continued for a long time. Just as the Lord worked through the apostles the more they were persecuted (Acts 19:20), my mother’s faith grew stronger the more she was insulted and scorned. The glory for all of this goes to God, who in such adverse circumstances saved and baptized souls with the Holy Spirit.</p>
+    <p>For two years my brother was ill, and for two years my mother endured the suffering and the taunts. On a bitterly cold night, 25 February, she knelt beside her bed as she always did before turning in. She was worn down by grief and by the insults. Even her own mother blamed Gino’s illness on her newfound faith. That night she told the Lord she would wrestle with him until he answered. She wept and begged him to show her mercy and heal her child.</p>
 
+    <p>At last she lay down. Half asleep, she heard a beautiful, gentle voice calling her. “Maria, get up and call on my name, and I will show you mercy.” Cold as it was, she got up. Her heart was warm with the Holy Spirit. She knelt by Gino’s cradle and prayed with all her heart.</p>
+
+    <p>“Lord, you know my name. I know it was you who called me. You told me to call on your name and you would show me mercy. Please, Lord, do your work tonight. Make yourself known to those who don’t know you. You are the living and true God, the King of kings, the Physician of physicians. Do whatever you will, but please, Lord, bring this ordeal to an end. Give me back my son as he was, or take him to be with you!”</p>
+
+    <p>As she prayed and wept, Dad called out, “Will you stop! Haven’t you had enough of praying to the devil?”</p>
+
+    <p>Mum called all the more earnestly on the thrice-holy name of the Lord. From the cradle came a noise like a stick snapping, followed at once by a sharp cry of pain. With her eyes still closed in prayer, Mum began to thank the Lord. She was sure God had acted. She stood up and looked into the cradle. There was her child, as well as he had been before his illness. Overjoyed, she picked him up and carried him to Dad. “Look what a great miracle the Lord has done tonight!” For more than an hour my father was too astonished to speak. Glory to the name of our great God!</p>
+
+    <p>Mum wrapped Gino in a blanket and went from door to door, calling, “Open up! Come and see what the Lord has done!” Before opening their doors, people said, “Poor Maria! She’s quite lost her mind since her boy fell ill.”</p>
+
+    <p>Curiosity got the better of them. They opened their doors and saw for themselves that the very Jesus they had so often mocked had worked a great miracle that night. Glory to God, for he is the living and true God!</p>
+
+    <p>That night Mum made a vow. “Lord, whatever illness comes upon me from now on, you will be my doctor and my medicine.”</p>
+
+    <p>That day God healed Gino and saved my father and nearly all the relatives on both sides of our family from the sickness of sin. Many of our neighbours came to faith too, and by God’s grace people continued turning to him for a long time afterwards. Just as the Lord worked through the apostles under persecution (Acts 19:20), my mother’s faith grew stronger with every insult. All the glory belongs to God. Even in those hard days he was saving people and baptising them in the Holy Spirit.</p>
   </ChapterLayout>
 )

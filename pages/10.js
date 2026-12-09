@@ -7,10 +7,16 @@ export default () => (
     next="/11"
     nextTitle="The Hand Injury">
 
-    <p>One day, my mother felt bloated and couldn’t urinate. My father called the doctor to find out what was wrong, and the diagnosis was nephritis. My mother was swollen like a balloon, and the doctor insisted that she be admitted to the hospital immediately, as she was at risk of dying. She, however, refused to be admitted, while my father tried to persuade her out of fear of losing her. My mother then said to him, “I made a vow to the Lord, and I intend to keep it. Whether I live or die, let His will be done in me.” My father, still concerned, went to find someone to give him a ride to take her to the hospital.</p>
-    <p>In the meantime, she pleaded with God with all her heart: “Lord, You must act right now; stretch out Your hand over me and heal me from this illness. Otherwise, the car will come, and they will take me by force to the hospital, and what will happen to Your testimony? Lord, reveal Yourself once again; You are my Doctor and my medicine.” As she prayed, she felt the urge to go to the bathroom. She slowly and carefully got out of bed, and with God's help, made her way to the bathroom. By His grace, she came out completely relieved and no longer swollen.</p>
-    <p>When my father returned with a car to take her to the hospital, he saw my mother and asked, “What happened?” And she replied, “And what do you think? That the Lord abandons those who trust in Him? He is righteous and does not leave adrift those who come to Him in faith.”</p>
-    <p>Whenever my mother was sick, she was always glad to have the doctor called, because once her illness was diagnosed, she was certain that the Lord would act. This way, she could testify about the illness from which the Lord had healed her. However, her joy was not in boasting about the healing itself, but in seizing the opportunity to testify about the greatness of Jesus and His love, which heals and saves from all evil.</p>
+    <p>One day Mum began to swell up and couldn’t pass water. Dad called the doctor, who diagnosed nephritis. By then she was swollen like a balloon. The doctor said she needed to go to hospital straight away. Her life was in danger.</p>
 
+    <p>Mum refused to go. Dad, afraid of losing her, tried to persuade her. “I made a covenant with the Lord,” she said, “and I mean to keep it. Whether I live or die, may his will be done in me.” Dad went to find someone with a car to take her to hospital as quickly as possible.</p>
+
+    <p>Meanwhile Mum prayed with all her heart. “Lord, I need you to act now. Lay your hand on me and heal me. Otherwise the car will come, and they’ll take me to hospital by force. What will become of my testimony to you then? Make yourself known once more, Lord. You’re my doctor and my medicine.”</p>
+
+    <p>As she prayed, she felt the need to pass water. Little by little she got out of bed and, with God’s help, made her way to the bathroom. By his grace, when she came out the swelling had gone. Dad arrived with the car, took one look at her and said, “What happened?”</p>
+
+    <p>“What do you think? Would the Lord abandon those who trust him? He is just. He won’t leave those who come to him in faith to fend for themselves.”</p>
+
+    <p>When Mum was ill, she was glad to have the doctor called. He could tell her what was wrong, and she was sure the Lord would act. Then she could tell people exactly what he had healed her of. What pleased her was the chance to speak of the greatness of Jesus and of his love, which heals and saves us from every evil.</p>
   </ChapterLayout>
 )
