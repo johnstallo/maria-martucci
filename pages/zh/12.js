@@ -3,7 +3,8 @@ import BibleQuote from '../../components/BibleQuote'
 
 export default () => (
   <ChapterLayout
-    pageTitle="玛利亚·马图奇 - 胃溃疡"
+    pageTitle="九十岁时的胃溃疡与生命的冠冕｜玛利亚·马图奇"
+    description="玛利亚年近九十时被诊断出胃溃疡。女儿记下母亲与家庭医生的对话，以及她为什么提起《启示录》中应许的生命冠冕。"
     chapterTitle="12. 胃溃疡"
     next="/zh/13"
     nextTitle="邻居的归信"

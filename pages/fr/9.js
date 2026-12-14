@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Tuberculose"
+    pageTitle="Maria Martucci face à la tuberculose | Récit de sa fille"
+    description="La fille de Maria Martucci raconte comment sa mère a vécu la tuberculose et témoigné de sa foi auprès d’un médecin de Tarente."
     chapterTitle="9. La Tuberculose"
     next="/fr/10"
     nextTitle="La Néphrite"

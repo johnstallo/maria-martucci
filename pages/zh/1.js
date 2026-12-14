@@ -3,7 +3,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="玛利亚·马图奇 - 简介"
+    pageTitle="玛利亚·马图奇在意大利莫托拉的童年"
+    description="玛利亚·马图奇于1909年出生在意大利南部的莫托拉。女儿回忆母亲身为长女，如何在外婆做针线活时操持家务，照顾弟弟妹妹。"
     chapterTitle="1. 简介"
     next="/zh/2"
     nextTitle="我母亲的皈依"

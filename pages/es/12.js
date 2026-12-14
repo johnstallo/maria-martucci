@@ -3,7 +3,8 @@ import BibleQuote from '../../components/BibleQuote'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Úlcera"
+    pageTitle="María Martucci a los 90 años | La úlcera de estómago"
+    description="Al hablar con el médico sobre una úlcera de estómago, María Martucci recuerda la promesa de la corona de la vida en Apocalipsis 2:10."
     chapterTitle="12. La Úlcera"
     next="/es/13"
     nextTitle="La Conversión de una Vecina"

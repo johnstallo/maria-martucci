@@ -4,7 +4,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - Conclusione"
+    pageTitle="Gli ultimi giorni di Maria Martucci e la sua fede in Gesù"
+    description="La figlia ricorda come la testimonianza di Maria Martucci arrivò fino in Australia e racconta le parole della madre sulla corona di spine di Gesù."
     chapterTitle="14. Conclusione"
     next="/it/15"
     nextTitle="Nota dell'Autrice"

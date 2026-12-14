@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="玛利亚·马图奇 - 烟草"
+    pageTitle="一次烟草走私误会让父亲戒了烟｜玛利亚·马图奇"
+    description="有人怀疑玛利亚一家走私烟草，便叫来了财政警察。女儿回忆那人后来带着食物登门道歉时，父亲为什么反倒要感谢他。"
     chapterTitle="8. 烟草"
     next="/zh/9"
     nextTitle="结核病"

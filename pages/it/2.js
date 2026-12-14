@@ -4,7 +4,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Conversione di Mia Madre"
+    pageTitle="La conversione di Maria Martucci a Massafra"
+    description="Un giovane saluta una vicina con la parola «Pace». La figlia di Maria Martucci racconta come quel saluto incuriosì sua madre e la portò a conoscere il Vangelo."
     chapterTitle="2. La Conversione di Mia Madre"
     next="/it/3"
     nextTitle="La Dura Prova"

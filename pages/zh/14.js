@@ -4,7 +4,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="玛利亚·马图奇 - 结论"
+    pageTitle="玛利亚·马图奇生命最后的日子与信仰见证"
+    description="母亲的见证从意大利传到了澳大利亚。女儿回忆玛利亚去世前两天，怎样用微弱的声音讲述耶稣所戴的荆棘冠冕。"
     chapterTitle="14. 结论"
     next="/zh/15"
     nextTitle="作者的说明"

@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="玛利亚·马图奇 - 肾炎"
+    pageTitle="母亲患上肾炎后与父亲的对话｜玛利亚·马图奇"
+    description="玛利亚因肾炎全身浮肿，医生建议立即住院。女儿回忆父亲怎样劝说母亲，以及母亲怎样向他解释自己与主所立的约。"
     chapterTitle="10. 肾炎"
     next="/zh/11"
     nextTitle="手部事故"

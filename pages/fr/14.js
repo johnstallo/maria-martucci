@@ -4,7 +4,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - Conclusion"
+    pageTitle="Les derniers jours de Maria Martucci | Souvenirs de sa fille"
+    description="Sa fille raconte comment le témoignage de Maria Martucci a voyagé jusqu’en Australie et rapporte ses paroles sur la couronne d’épines de Jésus."
     chapterTitle="14. Conclusion"
     next="/fr/15"
     nextTitle="Note de l'Auteur"

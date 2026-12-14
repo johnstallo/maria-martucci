@@ -3,7 +3,8 @@ import BibleQuote from '../../components/BibleQuote'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Conversión de una Vecina"
+    pageTitle="La vecina que abrazó el Evangelio | María Martucci"
+    description="Aunque no sabía leer, María Martucci conocía de memoria muchos versículos de la Biblia. Su hija relata cómo compartió el Evangelio con una vecina."
     chapterTitle="13. La Conversión de una Vecina"
     next="/es/14"
     nextTitle="Conclusión"

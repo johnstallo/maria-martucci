@@ -3,7 +3,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="María Martucci - Introducción"
+    pageTitle="La infancia de María Martucci en Mottola"
+    description="La hija de María Martucci cuenta cómo su madre, nacida en Mottola en 1909, cuidaba de sus hermanos menores mientras su madre trabajaba como costurera."
     chapterTitle="1. Introducción"
     next="/es/2"
     nextTitle="La Conversión de Mi Madre"

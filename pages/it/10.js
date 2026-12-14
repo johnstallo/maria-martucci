@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Nefrite"
+    pageTitle="Maria Martucci e la nefrite | Il racconto della figlia"
+    description="Quando il medico diagnostica una nefrite a Maria Martucci, il marito cerca di convincerla a ricoverarsi. La figlia ricorda la promessa della madre al Signore."
     chapterTitle="10. La Nefrite"
     next="/it/11"
     nextTitle="L’Incidente alla Mano"
