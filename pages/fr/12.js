@@ -3,7 +3,8 @@ import BibleQuote from '../../components/BibleQuote'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - L’ulcère"
+    pageTitle="À 90 ans, Maria Martucci parle de sa foi à son médecin"
+    description="Face à un ulcère à l’estomac, Maria Martucci évoque devant son médecin la couronne de vie promise dans le livre de l’Apocalypse."
     chapterTitle="12. L’ulcère"
     next="/fr/13"
     nextTitle="La Conversion d'une Voisine"

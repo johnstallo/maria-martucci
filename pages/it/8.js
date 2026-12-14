@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - Il Tabacco"
+    pageTitle="Il tabacco e la visita della Guardia di Finanza | Maria Martucci"
+    description="Un sospetto di contrabbando porta la Guardia di Finanza a casa di Maria Martucci. La figlia racconta come quella visita aiutò il padre a smettere di fumare."
     chapterTitle="8. Il Tabacco"
     next="/it/9"
     nextTitle="La Tubercolosi"

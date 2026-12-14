@@ -4,8 +4,8 @@ import Photo from '../../components/Photo'
 
 export default () => (
   <ChapterLayout
-    pageTitle="马萨夫拉福音派教会的起源｜玛利亚·马图奇"
-    description="玛利亚·安努齐亚塔·斯塔罗回忆信徒如何在她父母家中聚会，以及马萨夫拉的福音派教会如何逐渐发展。"
+    pageTitle="从家中聚会到马萨夫拉福音派教会的建立｜玛利亚·马图奇"
+    description="1947年，吉诺痊愈后，父亲也信了主。女儿回忆母亲怎样邀请牧师来马萨夫拉讲道，信徒又怎样在父母家中聚会。"
     chapterTitle="6. 马萨夫拉的教会"
     next="/zh/7"
     nextTitle="父亲的疾病"

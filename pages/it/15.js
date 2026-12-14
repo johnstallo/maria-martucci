@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - Nota dell'Autrice"
+    pageTitle="Crescere a Massafra durante la guerra | Maria Annunziata Stallo"
+    description="Nata a Massafra nel 1940, Maria Annunziata Stallo ricorda la povertà degli anni di guerra e la fede che sua madre, Maria Martucci, le trasmise con l’esempio."
     chapterTitle="Nota dell'Autrice"
     next="/it"
     nextTitle=""

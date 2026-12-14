@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Dura Prueba"
+    pageTitle="La meningitis de Gino en 1945 | María Martucci"
+    description="A los pocos meses de nacer, Gino enfermó de meningitis. Su hermana recuerda cómo María Martucci cuidaba al pequeño y lo difícil que era alimentarlo."
     chapterTitle="3. La Dura Prueba"
     next="/es/4"
     nextTitle="La Gallina"

@@ -3,7 +3,8 @@ import EditorialNote from '../../components/EditorialNote'
 
 export default () => (
   <ChapterLayout
-    pageTitle="玛利亚·马图奇 - 母鸡"
+    pageTitle="母亲为什么不吃那只母鸡？｜玛利亚·马图奇"
+    description="院子里的一只母鸡死了，父亲要母亲把它炖了。女儿回忆玛利亚如何在饭桌上坚持自己的信仰，以及后来父亲对她说的一番话。"
     chapterTitle="4. 母鸡"
     next="/zh/5"
     nextTitle="吉诺的康复"

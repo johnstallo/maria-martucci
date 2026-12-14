@@ -2,7 +2,8 @@ import ChapterLayout from '../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - Author’s Note"
+    pageTitle="Growing Up in Wartime Massafra | Maria Annunziata Stallo"
+    description="Maria Martucci’s daughter recalls growing up in a family of seven children in Massafra and the Christian faith she learned from her mother’s example."
     chapterTitle="15. Author’s Note"
     next="/"
     nextTitle="Home">

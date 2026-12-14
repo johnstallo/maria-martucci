@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="玛利亚·马图奇 - 作者的说明"
+    pageTitle="在战时的马萨夫拉长大｜玛利亚·马图奇的女儿自述"
+    description="作者于1940年出生在马萨夫拉。她回忆战时的贫困生活，以及母亲玛利亚·马图奇怎样在有七个孩子的家中以身作则，把信仰传给孩子们。"
     chapterTitle="作者的说明"
     next="/zh"
     nextTitle=""

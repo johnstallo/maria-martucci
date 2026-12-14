@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - La Guérison de Gino"
+    pageTitle="La nuit de la guérison de Gino | Maria Martucci"
+    description="Après deux ans de maladie, Gino retrouve la santé. Sa sœur raconte la prière de leur mère, Maria Martucci, par une froide nuit de février."
     chapterTitle="5. La Guérison de Gino"
     next="/fr/6"
     nextTitle="L'Église de Massafra"

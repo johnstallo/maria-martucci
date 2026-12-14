@@ -2,7 +2,8 @@ import ChapterLayout from '../../components/ChapterLayout'
 
 export default () => (
   <ChapterLayout
-    pageTitle="Maria Martucci - El Tabaco"
+    pageTitle="El tabaco y una sospecha de contrabando | María Martucci"
+    description="La hija de María Martucci cuenta cómo una visita de la policía por una sospecha de contrabando de tabaco llevó a su padre a dejar de fumar."
     chapterTitle="8. El Tabaco"
     next="/es/9"
     nextTitle="La Tuberculosis"
